@@ -158,11 +158,10 @@
     {
      "at": 0.97,
      "on": "max",
-     "size": "xclose",
-     "height": "chest",
-     "az": -20,
-     "follow": true,
-     "punch": 1.09
+     "size": "wide",
+     "height": "ground",
+     "az": -30,
+     "follow": true
     }
    ],
    "sfx": [
@@ -363,7 +362,7 @@
      "at": 1.83,
      "on": "risstxx",
      "size": "medium",
-     "height": "high",
+     "height": "ground",
      "az": -40
     }
    ]
@@ -642,7 +641,7 @@
      "at": 0,
      "on": "risstxx",
      "size": "medium",
-     "height": "high",
+     "height": "ground",
      "az": 30
     }
    ],
@@ -881,8 +880,8 @@
      "at": 1.46,
      "on": "bruno",
      "size": "close",
-     "height": "high",
-     "az": 50
+     "height": "ground",
+     "az": -30
     }
    ],
    "sfx": [
@@ -949,7 +948,7 @@
      "pos": [
       0,
       -2,
-      9
+      11.5
      ],
      "show": "w2",
      "hide": "w5"
@@ -1150,8 +1149,8 @@
      "at": 2.12,
      "on": "nena",
      "size": "medium",
-     "height": "high",
-     "az": -55
+     "height": "ground",
+     "az": -35
     }
    ],
    "life": [
@@ -1468,14 +1467,14 @@
      "at": "w5",
      "on": "bruno",
      "size": "close",
-     "height": "chest",
+     "height": "ground",
      "az": -10
     },
     {
      "at": 1.39,
      "on": "bruno",
      "size": "xclose",
-     "height": "chest",
+     "height": "ground",
      "az": -20,
      "punch": 1.51
     }
@@ -1705,9 +1704,9 @@
     {
      "at": 1.14,
      "on": "risstxx",
-     "size": "medium",
-     "height": "top",
-     "az": -40
+     "size": "close",
+     "height": "ground",
+     "az": 30
     }
    ],
    "sfx": [
@@ -1953,9 +1952,9 @@
     {
      "at": 1.71,
      "on": "nena",
-     "size": "close",
-     "height": "high",
-     "az": 50
+     "size": "xclose",
+     "height": "ground",
+     "az": -15
     }
    ],
    "life": [

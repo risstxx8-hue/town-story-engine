@@ -239,7 +239,7 @@
      "on": "remy",
      "size": "medium",
      "height": "top",
-     "az": -40
+     "az": -25
     }
    ],
    "sfx": [
@@ -391,7 +391,7 @@
      "on": "theo",
      "size": "close",
      "height": "high",
-     "az": 50
+     "az": 25
     }
    ],
    "life": [
@@ -554,7 +554,7 @@
      "on": "vega",
      "size": "medium",
      "height": "high",
-     "az": -55
+     "az": -25
     }
    ],
    "life": [
@@ -954,7 +954,7 @@
      "at": "w6",
      "on": "risstxx",
      "size": "medium",
-     "height": "high",
+     "height": "ground",
      "az": 15
     },
     {
@@ -1316,7 +1316,7 @@
      "on": "fogo",
      "size": "close",
      "height": "high",
-     "az": 50
+     "az": 25
     }
    ],
    "life": [
@@ -1556,7 +1556,7 @@
      "at": 0.9,
      "on": "kira",
      "size": "medium",
-     "height": "high",
+     "height": "ground",
      "az": -55
     },
     {
@@ -1950,7 +1950,7 @@
      "on": "luna",
      "size": "medium",
      "height": "high",
-     "az": -40
+     "az": -25
     }
    ],
    "life": [
@@ -2094,7 +2094,7 @@
      "on": "risstxx",
      "size": "close",
      "height": "high",
-     "az": 50
+     "az": 25
     }
    ],
    "life": [

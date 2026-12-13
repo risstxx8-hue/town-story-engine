@@ -363,7 +363,7 @@
      "on": "nico",
      "size": "medium",
      "height": "top",
-     "az": -40
+     "az": -25
     },
     {
      "at": "w7",
@@ -423,7 +423,7 @@
      "on": "nico",
      "size": "close",
      "height": "high",
-     "az": 50
+     "az": 25
     }
    ],
    "life": [
@@ -594,7 +594,7 @@
      "on": "risstxx",
      "size": "medium",
      "height": "high",
-     "az": -55
+     "az": -25
     }
    ],
    "life": [
@@ -1331,7 +1331,7 @@
      "on": "ben",
      "size": "medium",
      "height": "top",
-     "az": -40
+     "az": -25
     }
    ],
    "life": [
@@ -1425,7 +1425,7 @@
      },
      "size": "medium",
      "height": "high",
-     "az": 50
+     "az": 25
     }
    ],
    "life": [
@@ -1647,7 +1647,7 @@
      },
      "size": "medium",
      "height": "high",
-     "az": -55
+     "az": -25
     }
    ],
    "life": [
