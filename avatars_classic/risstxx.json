@@ -10,11 +10,11 @@
     "left_leg": "#C8D8D0",
     "right_leg": "#C8D8D0"
   },
-  "face": "personajes/risstxx/face_vampiro.png",
+  "face": "personajes/risstxx/face_vampiro_roblox.png",
   "accessories": [
     139952763739095
   ],
   "shirt": "personajes/risstxx/shirt_risstxx.png",
   "pants": "personajes/risstxx/pants_risstxx.png",
-  "note": "pelo de remy recoloreado a castano (recolor hecho a mano, ver personajes/risstxx)"
+  "note": "pelo de remy recoloreado a castano (recolor hecho a mano, ver personajes/risstxx); cara = Playful Vampire del catalogo de Roblox; pelo subido 0.14"
 }
