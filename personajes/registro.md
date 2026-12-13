@@ -27,3 +27,6 @@ Caras (30 por personaje): se hacen en el paso 4, después de aprobar esta lista.
 | video | salen | descansan |
 |---|---|---|
 | 1. Don't Laugh | RISSTXX, KIRA, MAX, SOFI, PROFE RITA, BRUNO, ABUELA NENA | TOBI, LUNA, DON PEPE, GUS, DRA. VEGA, VECINO, NICO, FOGO |
+| 2. Lies Sink You | RISSTXX, TOBI, LUNA, MAX, DON PEPE | KIRA, BRUNO, ABUELA NENA, PROFE RITA, GUS, DRA. VEGA, VECINO, NICO, SOFI, FOGO |
+| 3. Late = Turkey | RISSTXX, SOFI, NICO, GUS, PROFE RITA, BRUNO, ABUELA NENA | KIRA, TOBI, LUNA, MAX, DON PEPE, DRA. VEGA, VECINO, FOGO |
+| 4. Sneeze Wings | RISSTXX, DRA. VEGA, LUNA, FOGO, KIRA | TOBI, BRUNO, ABUELA NENA, MAX, DON PEPE, PROFE RITA, GUS, VECINO, NICO, SOFI |
