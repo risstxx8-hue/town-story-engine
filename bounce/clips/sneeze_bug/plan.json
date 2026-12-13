@@ -808,9 +808,10 @@
     {
      "at": 0,
      "on": "risstxx",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
-     "az": 0
+     "az": 0,
+     "follow": true
     }
    ],
    "life": [
@@ -1643,12 +1644,8 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "kira",
-      "luna",
-      "risstxx"
-     ],
-     "size": "wide",
+     "on": "risstxx",
+     "size": "medium",
      "height": "chest",
      "az": 0
     }
