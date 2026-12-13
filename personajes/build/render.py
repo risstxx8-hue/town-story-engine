@@ -54,7 +54,7 @@ bpy.ops.mesh.primitive_plane_add(size=300); g=bpy.context.object; g.data.materia
 w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True
 w.node_tree.nodes['Background'].inputs['Color'].default_value=lin([.91,.92,.94])+[1]; w.node_tree.nodes['Background'].inputs['Strength'].default_value=1.0
 bpy.ops.object.light_add(type='SUN',rotation=(math.radians(45),0,math.radians(-30))); bpy.context.object.data.energy=2.5; bpy.context.object.data.angle=math.radians(10)
-bpy.ops.object.camera_add(location=(0,-80,2.95),rotation=(math.radians(90),0,0)); cam=bpy.context.object; sc.camera=cam
+bpy.ops.object.camera_add(location=(0,-80,3.3),rotation=(math.radians(90),0,0)); cam=bpy.context.object; sc.camera=cam
 cam.data.type='ORTHO'; cam.data.ortho_scale=max(len(dirs)*SP+0.6,8)
 sc.render.engine='CYCLES'; sc.cycles.samples=40; sc.cycles.use_denoising=True
 sc.render.resolution_x=max(300*len(dirs),800); sc.render.resolution_y=int(sc.render.resolution_x*7.0/cam.data.ortho_scale)

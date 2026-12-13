@@ -3,17 +3,19 @@
   "role": "recurrente: alcalde",
   "height": 1.2,
   "body_colors": {
-    "head": "#F5CDB0",
-    "torso": "#F5CDB0",
-    "left_arm": "#F5CDB0",
-    "right_arm": "#F5CDB0",
-    "left_leg": "#F5CDB0",
-    "right_leg": "#F5CDB0"
+    "head": "#FBE6D8",
+    "torso": "#FBE6D8",
+    "left_arm": "#FBE6D8",
+    "right_arm": "#FBE6D8",
+    "left_leg": "#FBE6D8",
+    "right_leg": "#FBE6D8"
   },
   "face": "assets/generated/faces_classic/sus.png",
   "accessories": [
-    90827338006970
+    90827338006970,
+    18612807700
   ],
   "shirt": 12445683782,
-  "pants": 11413256770
+  "pants": 11413256770,
+  "note": "sombrero recoloreado a marron y barba (de pizza_guy) a blanco"
 }

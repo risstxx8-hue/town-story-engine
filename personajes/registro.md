@@ -10,7 +10,7 @@ Ropa: piezas reales del catálogo de Roblox que ya trae el motor (mezcladas con 
 | 3 | BRUNO | núcleo | grandote rival, en el fondo blando | "Yo no lloro, se me metió un bloque en el ojo." | pelo jax, sudadera jax, pantalón dad | light / 1.15 |
 | 4 | LUNA | núcleo | tranquila y misteriosa, siempre sabe algo | "Ya lo sabía. Siempre lo sé." | pelo tess, suéter tess, pantalón theo | fair / 1.0 |
 | 5 | ABUELA NENA | núcleo | abuela caótica, más valiente que todos | "En mis tiempos los bloques eran redondos." | grandma completa | light / 1.1 |
-| 6 | DON PEPE | recurrente | alcalde tacaño | "Esa regla la inventé yo… y la cobro." | mayor completo | fair / 1.2 |
+| 6 | DON PEPE | recurrente | alcalde tacaño | "Esa regla la inventé yo… y la cobro." | traje de mayor, sombrero de copa marrón, barba blanca | blanco #FBE6D8 / 1.2 |
 | 7 | PROFE RITA | recurrente | maestra estricta | "Eso va al examen." | pelo mom, suéter mom, pantalón teacher | tan / 1.15 |
 | 8 | GUS | recurrente | repartidor que llega en el peor momento | "¿Alguien pidió… caos?" | pizza_guy completo | tan / 1.15 |
 | 9 | MAX | recurrente | primo pequeño, travieso | "¡Yo no fui! …bueno, un poco." | pelo ivy, sudadera ivy, pantalón ben | light / 0.9 |
