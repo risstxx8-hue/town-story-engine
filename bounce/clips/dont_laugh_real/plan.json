@@ -1,4 +1,5 @@
 {
+ "caption_style": "caps_top",
  "cast": {
   "risstxx": "risstxx",
   "kira": "kira",
@@ -153,6 +154,15 @@
      "height": "ground",
      "az": 20,
      "follow": true
+    },
+    {
+     "at": 0.97,
+     "on": "max",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "follow": true,
+     "punch": 1.09
     }
    ],
    "sfx": [
@@ -262,6 +272,12 @@
       -1.6
      ],
      "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_feliz",
+     "at": 1.06
     }
    ],
    "flying": {
@@ -274,6 +290,13 @@
      "size": "close",
      "height": "chest",
      "az": -15
+    },
+    {
+     "at": 1.06,
+     "on": "risstxx",
+     "size": "close",
+     "height": "ground",
+     "az": 35
     }
    ],
    "life": [
@@ -335,6 +358,13 @@
      "size": "wide",
      "height": "ground",
      "az": -25
+    },
+    {
+     "at": 1.83,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "high",
+     "az": -40
     }
    ]
   },
@@ -817,6 +847,12 @@
      "do": "face",
      "face": "risstxx/burla",
      "at": "w5"
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 1.46
     }
    ],
    "flying": {
@@ -840,6 +876,13 @@
      "size": "wide",
      "height": "ground",
      "az": 0
+    },
+    {
+     "at": 1.46,
+     "on": "bruno",
+     "size": "close",
+     "height": "high",
+     "az": 50
     }
    ],
    "sfx": [
@@ -1011,6 +1054,14 @@
      "height": "chest",
      "az": 20,
      "follow": true
+    },
+    {
+     "at": 1.0,
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": -30,
+     "follow": true
     }
    ],
    "life": [
@@ -1081,11 +1132,26 @@
      "az": 0
     },
     {
+     "at": 0.65,
+     "on": "nena",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "punch": 0.77
+    },
+    {
      "at": "w6",
      "on": "nena",
      "size": "close",
      "height": "chest",
      "az": 20
+    },
+    {
+     "at": 2.12,
+     "on": "nena",
+     "size": "medium",
+     "height": "high",
+     "az": -55
     }
    ],
    "life": [
@@ -1404,6 +1470,14 @@
      "size": "close",
      "height": "chest",
      "az": -10
+    },
+    {
+     "at": 1.39,
+     "on": "bruno",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 1.51
     }
    ],
    "sfx": [
@@ -1513,6 +1587,12 @@
      "do": "face",
      "face": "risstxx/sorprendido",
      "at": "w6"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": 1.5
     }
    ],
    "look": "day",
@@ -1534,6 +1614,14 @@
      "size": "close",
      "height": "chest",
      "az": 20,
+     "follow": true
+    },
+    {
+     "at": 1.5,
+     "on": "risstxx",
+     "size": "close",
+     "height": "ground",
+     "az": 35,
      "follow": true
     }
    ],
@@ -1613,6 +1701,13 @@
      "size": "medium",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 1.14,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "top",
+     "az": -40
     }
    ],
    "sfx": [
@@ -1828,6 +1923,12 @@
      "do": "face",
      "face": "risstxx/carcajada",
      "at": "w8"
+    },
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/carcajada",
+     "at": 1.71
     }
    ],
    "look": "day",
@@ -1848,6 +1949,13 @@
      "size": "medium",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 1.71,
+     "on": "nena",
+     "size": "close",
+     "height": "high",
+     "az": 50
     }
    ],
    "life": [

@@ -93,6 +93,13 @@ crosswalks, traffic lights, bus shelter; near-side shops are cut away when the c
 table on a rug, TV wall), `classroom` (desks `desk1-8` facing +y around a centre aisle, chalkboard "TEST ON
 FRIDAY!" + teacher's desk on the front wall, cork board, cubbies, windows). Added 2026-12-13.
 
+Reference-style punch-up (the "In This World" compilation, 2026-12-13): after `voice`, run
+`MAXGAP=1.12 python bounce/tools/plan_punchup.py bounce/clips/<clip>` for a cut every ~0.8 s with unusual angles
+(xclose, ground, top, high), a stronger face on each new close-up and some gestures, then `check` again.
+`"caption_style": "caps_top"` in plan.json shows one CAPS word at a time above the heads (Montserrat 800,
+baseline 23 % from the top) instead of the lowercase Fredoka word under the middle. Thumbnail: render one frame at
+1620x2880 (`--samples 32 --quality final`) and add the title with `bounce/tools/thumb_title.py`.
+
 ## 0e. Characters
 
 `python make_video.py cast` lists every character (picture: `assets/cast_lineup.jpg`). 33 come bundled, in real

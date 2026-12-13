@@ -1,4 +1,5 @@
 {
+ "caption_style": "caps_top",
  "cast": {
   "risstxx": "risstxx",
   "sofi": "sofi",
@@ -46,6 +47,12 @@
      "do": "turkey",
      "at": "w9",
      "id": "t0"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 1.06
     }
    ],
    "turkeys": [
@@ -64,6 +71,15 @@
      "height": "chest",
      "az": 160,
      "follow": true
+    },
+    {
+     "at": 1.06,
+     "on": "dex",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "follow": true,
+     "punch": 1.18
     }
    ],
    "sfx": [
@@ -259,6 +275,17 @@
      "size": "medium",
      "height": "ground",
      "az": 15
+    },
+    {
+     "at": 0.6,
+     "on": {
+      "x": -2,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 35
     }
    ],
    "sfx": [
@@ -332,6 +359,13 @@
      "az": 15
     },
     {
+     "at": 0.74,
+     "on": "nico",
+     "size": "medium",
+     "height": "top",
+     "az": -40
+    },
+    {
      "at": "w7",
      "on": "nico",
      "size": "close",
@@ -383,6 +417,13 @@
      "size": "medium",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.77,
+     "on": "nico",
+     "size": "close",
+     "height": "high",
+     "az": 50
     }
    ],
    "life": [
@@ -421,6 +462,13 @@
      "size": "close",
      "height": "chest",
      "az": 20
+    },
+    {
+     "at": 0.66,
+     "on": "nico",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
     }
    ],
    "life": [
@@ -449,6 +497,12 @@
      "do": "face",
      "face": "risstxx/presumido",
      "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/guino",
+     "at": 0.67
     }
    ],
    "shots": [
@@ -458,6 +512,14 @@
      "size": "medium",
      "height": "chest",
      "az": 15
+    },
+    {
+     "at": 0.67,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "punch": 0.79
     }
    ]
   },
@@ -526,6 +588,13 @@
      "size": "medium",
      "height": "chest",
      "az": 10
+    },
+    {
+     "at": 0.59,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "high",
+     "az": -55
     }
    ],
    "life": [
@@ -645,6 +714,18 @@
      "who": "gus",
      "do": "shock",
      "at": "w12"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_feliz",
+     "at": 0.71
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 3.22
     }
    ],
    "props": [
@@ -702,6 +783,14 @@
      "follow": true
     },
     {
+     "at": 0.71,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
      "at": "w8",
      "on": "gus",
      "size": "medium",
@@ -717,6 +806,14 @@
      "size": "medium",
      "height": "chest",
      "az": 55
+    },
+    {
+     "at": 3.22,
+     "on": "gus",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 3.34
     }
    ],
    "sfx": [
@@ -1121,6 +1218,12 @@
      "do": "face",
      "face": "roblox/sorpresa_feliz",
      "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "roblox/presumido",
+     "at": 0.75
     }
    ],
    "turkeys": [
@@ -1152,6 +1255,13 @@
      "size": "medium",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.75,
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 35
     },
     {
      "at": "w7",
@@ -1215,6 +1325,13 @@
      "size": "close",
      "height": "chest",
      "az": -15
+    },
+    {
+     "at": 0.83,
+     "on": "ben",
+     "size": "medium",
+     "height": "top",
+     "az": -40
     }
    ],
    "life": [
@@ -1298,6 +1415,17 @@
      "size": "wide",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.65,
+     "on": {
+      "x": 0,
+      "y": -3,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "high",
+     "az": 50
     }
    ],
    "life": [
@@ -1396,6 +1524,13 @@
      "size": "wide",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 1.11,
+     "on": "theo",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
     }
    ],
    "life": [
@@ -1484,6 +1619,15 @@
      "follow": true
     },
     {
+     "at": 0.85,
+     "on": "rita",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "follow": true,
+     "punch": 0.97
+    },
+    {
      "at": "w7",
      "on": {
       "x": 14,
@@ -1493,6 +1637,17 @@
      "size": "wide",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 2.54,
+     "on": {
+      "x": 14,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "high",
+     "az": -55
     }
    ],
    "life": [
@@ -1516,6 +1671,12 @@
      "do": "face",
      "face": "roblox/neutra",
      "at": 0
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": 0.71
     }
    ],
    "turkeys": [
@@ -1543,6 +1704,13 @@
      "size": "medium",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.71,
+     "on": "bruno",
+     "size": "close",
+     "height": "chest",
+     "az": 40
     }
    ],
    "life": [
@@ -1872,6 +2040,14 @@
      "height": "chest",
      "az": -35,
      "world_az": true
+    },
+    {
+     "at": 0.64,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 0.76
     }
    ],
    "life": [
@@ -2105,6 +2281,12 @@
      "do": "turkey",
      "at": "w5",
      "id": "tbr"
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0.77
     }
    ],
    "turkeys": [
@@ -2133,6 +2315,13 @@
      "size": "medium",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.77,
+     "on": "bruno",
+     "size": "close",
+     "height": "ground",
+     "az": 35
     }
    ],
    "sfx": [

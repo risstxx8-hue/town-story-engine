@@ -1,4 +1,5 @@
 {
+ "caption_style": "caps_top",
  "cast": {
   "risstxx": "risstxx",
   "vega": "vega",
@@ -64,6 +65,14 @@
      "size": "wide",
      "height": "ground",
      "az": -15
+    },
+    {
+     "at": 1.62,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 1.74
     }
    ],
    "sfx": [
@@ -115,6 +124,13 @@
      "size": "medium",
      "height": "chest",
      "az": 15
+    },
+    {
+     "at": 0.62,
+     "on": "theo",
+     "size": "close",
+     "height": "ground",
+     "az": 35
     }
    ],
    "sfx": [
@@ -217,6 +233,13 @@
      "size": "medium",
      "height": "ground",
      "az": 10
+    },
+    {
+     "at": 0.65,
+     "on": "remy",
+     "size": "medium",
+     "height": "top",
+     "az": -40
     }
    ],
    "sfx": [
@@ -338,6 +361,18 @@
      "do": "face",
      "face": "roblox/asustado",
      "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0.7
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.75,
+     "pose": "hands_on_head"
     }
    ],
    "bugs": {
@@ -350,6 +385,13 @@
      "size": "medium",
      "height": "chest",
      "az": -15
+    },
+    {
+     "at": 0.7,
+     "on": "theo",
+     "size": "close",
+     "height": "high",
+     "az": 50
     }
    ],
    "life": [
@@ -393,6 +435,13 @@
      "size": "medium",
      "height": "chest",
      "az": 15
+    },
+    {
+     "at": 0.61,
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
     }
    ]
   },
@@ -433,6 +482,14 @@
      "size": "close",
      "height": "chest",
      "az": -10
+    },
+    {
+     "at": 0.99,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "punch": 1.11
     }
    ]
   },
@@ -491,6 +548,13 @@
      "size": "close",
      "height": "chest",
      "az": 15
+    },
+    {
+     "at": 1.77,
+     "on": "vega",
+     "size": "medium",
+     "height": "high",
+     "az": -55
     }
    ],
    "life": [
@@ -548,6 +612,14 @@
      "size": "close",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.88,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 1.0
     }
    ],
    "life": [
@@ -884,6 +956,13 @@
      "size": "medium",
      "height": "high",
      "az": 15
+    },
+    {
+     "at": 1.54,
+     "on": "risstxx",
+     "size": "close",
+     "height": "ground",
+     "az": 35
     }
    ],
    "sfx": [
@@ -1112,6 +1191,14 @@
      "height": "ground",
      "az": 160,
      "follow": true
+    },
+    {
+     "at": 0.97,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": true
     }
    ],
    "sfx": [
@@ -1208,6 +1295,12 @@
      "do": "face",
      "face": "roblox/neutra",
      "at": 0
+    },
+    {
+     "who": "fogo",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": 0.8
     }
    ],
    "shots": [
@@ -1217,6 +1310,13 @@
      "size": "close",
      "height": "chest",
      "az": 10
+    },
+    {
+     "at": 0.8,
+     "on": "fogo",
+     "size": "close",
+     "height": "high",
+     "az": 50
     }
    ],
    "life": [
@@ -1287,6 +1387,13 @@
      "size": "wide",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.59,
+     "on": "kira",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
     }
    ],
    "sfx": [
@@ -1335,6 +1442,12 @@
      "do": "face",
      "face": "risstxx/sorprendido",
      "at": "w3"
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0.72
     }
    ],
    "bugs": {
@@ -1347,6 +1460,14 @@
      "size": "medium",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.72,
+     "on": "kira",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "punch": 0.84
     }
    ],
    "sfx": [
@@ -1430,6 +1551,20 @@
      "size": "wide",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.9,
+     "on": "kira",
+     "size": "medium",
+     "height": "high",
+     "az": -55
+    },
+    {
+     "at": 1.67,
+     "on": "kira",
+     "size": "close",
+     "height": "chest",
+     "az": 40
     }
    ],
    "life": [
@@ -1472,6 +1607,15 @@
      "height": "chest",
      "az": 0,
      "follow": true
+    },
+    {
+     "at": 0.67,
+     "on": "luna",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "follow": true,
+     "punch": 0.79
     }
    ],
    "life": [
@@ -1501,6 +1645,12 @@
      "do": "face",
      "face": "roblox/neutra",
      "at": 0
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": 0.53
     }
    ],
    "shots": [
@@ -1510,6 +1660,13 @@
      "size": "close",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.53,
+     "on": "luna",
+     "size": "close",
+     "height": "ground",
+     "az": 35
     }
    ],
    "life": [
@@ -1787,6 +1944,13 @@
      "size": "wide",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.83,
+     "on": "luna",
+     "size": "medium",
+     "height": "high",
+     "az": -40
     }
    ],
    "life": [
@@ -1902,6 +2066,12 @@
      "do": "face",
      "face": "roblox/travieso",
      "at": "w3"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/burla",
+     "at": 0.77
     }
    ],
    "bugs": {
@@ -1918,6 +2088,13 @@
      "size": "medium",
      "height": "chest",
      "az": 0
+    },
+    {
+     "at": 0.77,
+     "on": "risstxx",
+     "size": "close",
+     "height": "high",
+     "az": 50
     }
    ],
    "life": [

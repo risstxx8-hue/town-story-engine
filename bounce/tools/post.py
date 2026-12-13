@@ -44,6 +44,11 @@ STYLES = {
 WORD_FONTS = [(os.path.join(ROOT, "assets", "fonts", "Fredoka-var.ttf"), (700, 100))] + TITLE_FONTS
 STYLES["word"] = dict(fonts=WORD_FONTS, cap=34.0 / 540, base=0.61, pitch=56 / 960, stroke=5.0 / 540, track=0.0,
                       wrap=0.9, color=(255, 255, 255), pop=True)
+# "word_top": one word at a time in CAPS above the heads, heavy sans (reference "In This World" compilation,
+# 2026-12-13: baseline ~23 % from the top, cap height ~4.8 % of the width). plan.json "caption_style": "caps_top".
+TOP_FONTS = [(os.path.join(ROOT, "assets", "fonts", "Montserrat-800.ttf"), None)] + TITLE_FONTS
+STYLES["word_top"] = dict(fonts=TOP_FONTS, cap=26.0 / 540, base=0.235, pitch=44 / 960, stroke=3.6 / 540,
+                          track=0.01, wrap=0.9, color=(255, 255, 255), pop=True)
 _font_cache = {}
 
 
