@@ -99,6 +99,9 @@ Reference-style punch-up (the "In This World" compilation, 2026-12-13): after `v
 `"caption_style": "caps_top"` in plan.json shows one CAPS word at a time above the heads (Montserrat 800,
 baseline 23 % from the top) instead of the lowercase Fredoka word under the middle. Thumbnail: render one frame at
 1620x2880 (`--samples 32 --quality final`) and add the title with `bounce/tools/thumb_title.py`.
+Music with more energy: `python audio_tools/music_gen.py 45 bounce/clips/<clip>/audio/music.wav --bpm 128 --key 0`
+(drums, sidechained bass, pluck arpeggio, risers, a breakdown ~58 % in, a hit on the last word), then mix with
+`--music-db 16`. Voice: Kokoro am_adam, `kokoro_pitch` 8 with a low-end cut (the user's pick, 2026-12-13).
 
 ## 0e. Characters
 

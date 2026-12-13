@@ -28,8 +28,9 @@ plan._time_beats()
 
 INTERIOR = {"classroom", "living_room", "school_hall", "school_hall_night", "cafeteria", "bedroom", "doctor_office",
             "dining_room", "kitchen", "library", "gym", "hospital"}
-CYCLE = [("xclose", "chest", -20), ("close", "ground", 35), ("medium", "top", -40), ("close", "high", 50),
-         ("wide", "ground", -30), ("xclose", "ground", 15), ("medium", "high", -55), ("close", "chest", 40)]
+# high/top only on wides: from above a medium or close shot shows the top of the head (video review 2026-12-13)
+CYCLE = [("xclose", "chest", -20), ("close", "ground", 35), ("wide", "high", -25), ("close", "ground", -30),
+         ("wide", "ground", -30), ("xclose", "ground", 15), ("medium", "ground", -40), ("close", "chest", 30)]
 STRONGER = {"neutra": "sorprendido", "feliz": "super_feliz", "super_feliz": "carcajada", "carcajada": "super_super_feliz",
             "triste": "llorando", "nervioso": "angustiado", "enojado": "furioso", "sospechoso": "travieso",
             "presumido": "guino", "asustado": "angustiado", "avergonzado": "timido", "sorprendido": "asustado",
@@ -91,6 +92,10 @@ for i, b in enumerate(plan.p["beats"]):
                 height = "chest" if height == "ground" else height
             if b.get("set") in INTERIOR and height == "top":
                 height = "high"
+            fl = set(b.get("flying", {})) | {x["who"] for x in acts if x.get("do") == "fly"}
+            if isinstance(on, str) and on in fl and b.get("set") in INTERIOR:   # flyers indoors: look up at them
+                height = "ground"
+                size = "close" if size == "xclose" else size
             sh = {"at": round(t, 2), "on": on, "size": size, "height": height, "az": az, "_new": 1}
             if prev.get("follow"):
                 sh["follow"] = True

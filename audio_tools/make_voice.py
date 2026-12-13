@@ -65,6 +65,10 @@ def kokoro_download():
             os.replace(dst + ".part", dst)
 
 
+# less boom under a raised voice (the user found am_adam +6 "a bit hoarse / too deep at times", 2026-12-13)
+CLEAR_EQ = "equalizer=f=120:t=q:w=1:g=-4,equalizer=f=220:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=2"
+
+
 def kokoro(text, voice, speed, out_dir):
     import numpy as np
     import soundfile as sf
@@ -84,7 +88,8 @@ def kokoro(text, voice, speed, out_dir):
     r = 2 ** (pitch / 12.0)
     import subprocess
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", raw, "-af",
-                    "asetrate=%d,aresample=%d,atempo=%.6f" % (round(sr * r), sr, 1.0 / r), path], check=True)
+                    "asetrate=%d,aresample=%d,atempo=%.6f,%s" % (round(sr * r), sr, 1.0 / r, CLEAR_EQ), path],
+                   check=True)
     os.remove(raw)
     return path
 
