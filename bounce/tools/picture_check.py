@@ -18,6 +18,21 @@ import propinfo  # noqa: E402
 RENDERABLE_HELD = set(propinfo.HAND)            # hand items the renderer builds (proplib + phone/camera)
 
 
+
+# Faces from assets/generated/faces/roblox/ and per-character folders (e.g. "risstxx/carcajada") count as the
+# engine face they mean, so the PICTURE check accepts them.
+FACE_ALIAS = {
+    "feliz": ("happy",), "carcajada": ("joy", "grin"), "super_feliz": ("joy", "grin"), "super_super_feliz": ("joy", "grin"),
+    "tonto": ("joy", "grin"), "sorpresa_feliz": ("joy", "shock"), "guino_lengua": ("grin",), "burla": ("grin", "smug"),
+    "vampiro": ("grin", "evil"), "travieso": ("evil", "smug"), "presumido": ("smug",), "sabelotodo": ("smug",),
+    "triste": ("sad",), "llorando": ("cry", "sob", "teary"), "angustiado": ("worried", "teary"),
+    "enojado": ("angry",), "furioso": ("furious", "angry"), "asustado": ("terror", "scream", "shock"),
+    "sorprendido": ("shock",), "sospechoso": ("sus",), "celoso": ("sus",), "mareado": ("dizzy",), "dormido": ("sleep",),
+    "avergonzado": ("blushing",), "timido": ("blushing",), "nervioso": ("worried",), "amoroso": ("love",),
+    "ojos_de_corazon": ("love",), "neutra": ("neutral",), "aburrido": ("blank",), "cansado": ("sleep",),
+    "enfermo": ("pain",), "estrellas": ("joy",), "hambriento": ("happy",), "pensando": ("neutral",),
+}
+
 def _evidence(b):
     ev = set()
     ev.add("set:" + b.get("set", ""))
@@ -42,6 +57,7 @@ def _evidence(b):
             ev.add("held:" + d.get("item", "camera"))
         if d.get("face"):
             ev.add("face:" + d["face"])
+            ev.update("face:" + a for a in FACE_ALIAS.get(d["face"].split("/")[-1], ()))
         if v == "sit" and str(d.get("on", "")).startswith("swing"):
             ev.update({"verb:swing", "prop:swing"})
         if v == "sleep":

@@ -26,4 +26,4 @@ Caras (30 por personaje): se hacen en el paso 4, después de aprobar esta lista.
 ## Apariciones
 | video | salen | descansan |
 |---|---|---|
-| (ninguno aún) | | |
+| 1. Don't Laugh | RISSTXX, KIRA, MAX, SOFI, PROFE RITA, BRUNO, ABUELA NENA | TOBI, LUNA, DON PEPE, GUS, DRA. VEGA, VECINO, NICO, FOGO |
