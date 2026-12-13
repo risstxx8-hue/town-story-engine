@@ -1,0 +1,19 @@
+{
+  "name": "nico",
+  "role": "recurrente: primo mayor, se cree youtuber",
+  "height": 1.1,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/smug.png",
+  "accessories": [
+    78195816190825
+  ],
+  "shirt": 2072082108,
+  "pants": 3890514537
+}

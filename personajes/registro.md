@@ -16,6 +16,9 @@ Ropa: piezas reales del catálogo de Roblox que ya trae el motor (mezcladas con 
 | 9 | MAX | recurrente | primo pequeño, travieso | "¡Yo no fui! …bueno, un poco." | pelo ivy, sudadera ivy, pantalón ben | light / 0.9 |
 | 10 | DRA. VEGA | invitado | doctora seria | "Respira. No, así no." | doctor completa | brown / 1.15 |
 | 11 | EL VECINO RARO | invitado | vecino que sabe demasiado | "Yo vi todo… desde el arbusto." | gary completo | fair / 1.2 |
+| 12 | NICO | recurrente | primo mayor, se cree youtuber famoso | "¡Denle like antes de que explote!" | pelo/sudadera kai, pantalón rosa | brown / 1.1 |
+| 13 | SOFI | recurrente | deportista, compite por todo | "Te gano. A lo que sea." | pelo lily, camiseta mia, jeans theo | fair / 1.0 |
+| 14 | FOGO | invitado | guardia de seguridad muy serio | "Nadie pasa. Ni yo." | fogg completo, pantalón principal | light / 1.15 |
 
 Evitados por logos/marcas: camiseta de remy (logo), traje de doctor_suit (parches de bandera/agencia).
 Caras (30 por personaje): se hacen en el paso 4, después de aprobar esta lista.
