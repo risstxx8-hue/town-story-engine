@@ -1,0 +1,21 @@
+{
+  "name": "aria",
+  "role": "la chica guapa (nueva)",
+  "height": 1.1,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "built_by": "personajes/build (sin Roblox)",
+  "base": "luna",
+  "shirt": "from:dex",
+  "pants": "from:kira",
+  "hair": "from:lily recolor ('#4a2a17', '#c98a4b')",
+  "body": "woman",
+  "face": "assets/generated/faces/roblox/super_feliz.png",
+  "note": "pelo de lily recoloreado a castano con reflejos miel; camisa de cuadros de dex; pantalon アリア (\"Aria\") de kira; torso de mujer (personajes/build/woman_torso.py)"
+}

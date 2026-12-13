@@ -73,7 +73,19 @@ def kokoro(text, voice, speed, out_dir):
     tts = Kokoro(os.path.join(KOKORO_DIR, "kokoro-v1.0.onnx"), os.path.join(KOKORO_DIR, "voices-v1.0.bin"))
     samples, sr = tts.create(text, voice=voice, speed=float(speed), lang="en-us")
     path = os.path.join(out_dir, "vo_raw.wav")
-    sf.write(path, np.asarray(samples, dtype=np.float32), sr)
+    pitch = float(settings.load()["voice"].get("kokoro_pitch", 0) or 0)
+    if not pitch:
+        sf.write(path, np.asarray(samples, dtype=np.float32), sr)
+        return path
+    # raise the tone by `pitch` semitones without changing the length (word timings stay valid); the timbre rises
+    # with it, which makes the voice younger (am_adam +6 matches the reference Shorts' narrator, 2026-12-13)
+    raw = os.path.join(out_dir, "_vo_unpitched.wav")
+    sf.write(raw, np.asarray(samples, dtype=np.float32), sr)
+    r = 2 ** (pitch / 12.0)
+    import subprocess
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", raw, "-af",
+                    "asetrate=%d,aresample=%d,atempo=%.6f" % (round(sr * r), sr, 1.0 / r), path], check=True)
+    os.remove(raw)
     return path
 
 

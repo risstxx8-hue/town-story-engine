@@ -80,6 +80,8 @@ SURFACES = {
     "bedroom": {"desk": (8.7, -0.5, 11.6, 5.3, 3.15), "bed": (-11.4, -8.0, -5.4, 2.0, 2.5)},
     "cafeteria": {"caf_table_l": (-26.0, 3.8, -17.0, 6.2, 3.1), "caf_table_r": (17.0, 3.8, 26.0, 6.2, 3.1)},
     "map_room": {"desk": (-4.0, -4.4, 4.0, -1.6, 3.1)},
+    "living_room": {"coffee_table": (5.8, -5.8, 10.2, -3.8, 1.4)},
+    "classroom": {"teacher_desk": (6.7, 6.0, 12.3, 8.4, 3.05)},
 }
 
 
@@ -90,6 +92,9 @@ SEATS = {
     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
+    "classroom": {"desk%d" % (i + 1): (x, y, 0.0, 1.55)
+                  for i, (y, x) in enumerate((y, x) for y in (-2.8, -7.8) for x in (-11.0, -5.5, 5.5, 11.0))},
+    "living_room": {"sofa%d" % (i + 1): (x, -9.1, 0.0, 2.0) for i, x in enumerate((5.4, 8.0, 10.6))},
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
 

@@ -87,6 +87,11 @@ When no set in `core/setinfo.py` or `render/setlib/*.json` fits the line's place
 5. Keep it. It is now in the catalogue for every future video.
 
 Saved sets: `north_pole` (Santa's Workshop, snow, tree, sleigh, reindeer).
+`city_street` (downtown: shops with awnings and signs, apartment blocks, glass towers, 4-lane road, parked cars,
+crosswalks, traffic lights, bus shelter; near-side shops are cut away when the camera is behind them),
+`living_room` (house inside: wooden staircase to an upstairs door, front door + coats, sofa `sofa1-3`, coffee
+table on a rug, TV wall), `classroom` (desks `desk1-8` facing +y around a centre aisle, chalkboard "TEST ON
+FRIDAY!" + teacher's desk on the front wall, cork board, cubbies, windows). Added 2026-12-13.
 
 ## 0e. Characters
 
