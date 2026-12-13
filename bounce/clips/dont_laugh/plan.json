@@ -213,7 +213,7 @@
   },
   {
    "text": "Bad news for me, because I laugh at everything.",
-   "set": "bedroom",
+   "set": "driveway",
    "place": {
     "risstxx": [
      0,
@@ -250,7 +250,7 @@
      "on": "risstxx",
      "size": "close",
      "height": "chest",
-     "az": 0
+     "az": -15
     }
    ],
    "life": [
@@ -369,10 +369,10 @@
     },
     {
      "at": "w4",
-     "on": "kira",
+     "on": "risstxx",
      "size": "close",
      "height": "chest",
-     "az": 20
+     "az": -10
     }
    ],
    "life": [
