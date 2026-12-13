@@ -12,7 +12,7 @@ import sets as S
 import sets_school as K
 from sets import Batch, mat, emit_mat, plane, cutaway, occluder
 
-X0, X1, Y0, Y1, H = -16.0, 16.0, -13.0, 11.0, 11.0
+X0, X1, Y0, Y1, H = -16.0, 16.0, -13.0, 11.0, 12.0
 DESK_X = (-11.0, -5.5, 5.5, 11.0)
 CHAIR_Y = (-2.8, -7.8)
 
@@ -118,7 +118,7 @@ def build(rng, lk):
     C.box((0, 0, H + 0.2), (X1 - X0 + 60, Y1 - Y0 + 60, 0.4), mat("cl_ceiling", "#f1f5f9", 0.8))
     for x in (-7.0, 7.0):
         for y in (-6.0, 3.0):
-            C.box((x, y, H - 0.12), (5.0, 2.0, 0.2), emit_mat("cl_panel", "#f8fbff", 2.0))
+            C.box((x, y, H - 0.12), (5.0, 2.0, 0.2), emit_mat("cl_panel", "#f8fbff", 1.6))
     cutaway(C.build(shadows=False), (0, 0, H), (0, 0, -1))
-    K.area_light((0, -1.5, H - 0.4), (14.0, 12.0), 1500.0, "#f6fbff", shadow=True)
+    K.area_light((0, -1.5, H - 0.4), (14.0, 12.0), 1150.0, "#f6fbff", shadow=True)
     K.area_light((X0 + 1.0, -1.0, 6.4), (18.0, 5.0), 400.0, "#dcefff", shadow=False, rot=(0, math.radians(90), 0))

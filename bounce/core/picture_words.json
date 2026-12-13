@@ -203,7 +203,9 @@
     "set:bedroom",
     "set:maze_deadend",
     "set:maze_exit",
-    "prop:door_leaf"
+    "prop:door_leaf",
+    "set:living_room",
+    "set:classroom"
    ]
   },
   {
@@ -257,7 +259,8 @@
    ],
    "need": [
     "set:bedroom",
-    "prop:desk"
+    "prop:desk",
+    "set:classroom"
    ]
   },
   {
@@ -411,7 +414,8 @@
    ],
    "need": [
     "set:school_front",
-    "set:driveway"
+    "set:driveway",
+    "set:city_street"
    ]
   },
   {
@@ -423,7 +427,8 @@
    "need": [
     "set:driveway",
     "set:bedroom",
-    "set:dining_room"
+    "set:dining_room",
+    "set:living_room"
    ]
   },
   {
@@ -433,7 +438,8 @@
    "need": [
     "set:park",
     "set:school_front",
-    "prop:bench"
+    "prop:bench",
+    "set:city_street"
    ]
   },
   {
@@ -994,6 +1000,42 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "city",
+    "downtown",
+    "traffic",
+    "crosswalk",
+    "skyscraper",
+    "skyscrapers",
+    "bus stop"
+   ],
+   "need": [
+    "set:city_street"
+   ]
+  },
+  {
+   "words": [
+    "upstairs",
+    "couch",
+    "sofa",
+    "living room"
+   ],
+   "need": [
+    "set:living_room",
+    "prop:stairs"
+   ]
+  },
+  {
+   "words": [
+    "chalkboard",
+    "blackboard",
+    "teacher's desk"
+   ],
+   "need": [
+    "set:classroom"
    ]
   }
  ]

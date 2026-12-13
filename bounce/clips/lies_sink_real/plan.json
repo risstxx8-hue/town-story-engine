@@ -1,0 +1,1510 @@
+{
+ "cast": {
+  "risstxx": "risstxx",
+  "tobi": "tobi",
+  "max": "max",
+  "pepe": "pepe",
+  "luna": "luna",
+  "theo": "theo",
+  "zoe": "zoe",
+  "gary": "gary",
+  "aria": "aria"
+ },
+ "beats": [
+  {
+   "text": "In this town, every time you lie, you sink into the floor.",
+   "set": "school_front",
+   "place": {
+    "risstxx": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/travieso",
+     "at": "w0"
+    },
+    {
+     "who": "risstxx",
+     "do": "sink",
+     "at": "w0",
+     "to": 2.6,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": "w1"
+    },
+    {
+     "who": "risstxx",
+     "do": "sink",
+     "at": "w9",
+     "to": 3.6,
+     "dur": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "kick": 0.3
+    },
+    {
+     "at": "w6",
+     "on": "risstxx",
+     "size": "close",
+     "height": "ground",
+     "az": -20
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Small lies take you to your knees.",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/nervioso",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "at": "w2",
+     "to": 1.5,
+     "slam": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Big lies take you to your neck.",
+   "set": "park",
+   "place": {
+    "zoe": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "roblox/sospechoso",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "at": "w1",
+     "to": 4.0,
+     "slam": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "The biggest lie ever told?",
+   "set": "school_hall_night",
+   "place": {
+    "gary": [
+     0,
+     0,
+     0,
+     4.4
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "roblox/nervioso",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "They're still digging.",
+   "set": "school_hall_night",
+   "place": {
+    "gary": [
+     0,
+     0,
+     0,
+     4.4
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "sink",
+     "at": 0,
+     "to": 5.6,
+     "dur": 1.2
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "close",
+     "height": "high",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My cousin Max said he didn't eat the cookies.",
+   "set": "living_room",
+   "place": {
+    "max": [
+     7.5,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "eat",
+     "at": "w5",
+     "item": "cookie",
+     "until": "w8"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "roblox/travieso",
+     "at": "w3"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "roblox/sabelotodo",
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookies",
+     "on": "coffee_table",
+     "x": 10.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "max",
+      "prop:cookies"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now he's just a head on the carpet.",
+   "set": "living_room",
+   "place": {
+    "max": [
+     7.5,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "sink",
+     "at": "w1",
+     "to": 4.0,
+     "slam": true
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "roblox/aburrido",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Risstxx, and I'm a terrible liar.",
+   "set": "city_street",
+   "place": {
+    "risstxx": [
+     0,
+     2,
+     0
+    ],
+    "aria": [
+     -14,
+     -1.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/feliz",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/avergonzado",
+     "at": "w4"
+    },
+    {
+     "who": "aria",
+     "do": "walk",
+     "to": [
+      14,
+      -1.6
+     ],
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Yesterday Tobi asked if I liked his new hair.",
+   "set": "city_street",
+   "place": {
+    "tobi": [
+     -2.5,
+     2,
+     20
+    ],
+    "risstxx": [
+     2.5,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "tobi",
+     "do": "face",
+     "face": "roblox/presumido",
+     "at": "w1"
+    },
+    {
+     "who": "tobi",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sospechoso",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tobi",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "tobi",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I said yes.",
+   "set": "city_street",
+   "place": {
+    "tobi": [
+     -2.5,
+     2,
+     20
+    ],
+    "risstxx": [
+     2.5,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/nervioso",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "nod",
+     "at": "w2"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/feliz",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Down to my belly.",
+   "set": "city_street",
+   "place": {
+    "tobi": [
+     -2.5,
+     2,
+     20
+    ],
+    "risstxx": [
+     2.5,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "sink",
+     "at": "w0",
+     "to": 2.6,
+     "slam": true
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "kick": "w0+0.1"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "But here's a weird fact: say something embarrassing, and you pop right back out.",
+   "set": "living_room",
+   "place": {
+    "risstxx": [
+     -3,
+     1,
+     0,
+     2.6
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sabelotodo",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/avergonzado",
+     "at": "w5"
+    },
+    {
+     "who": "risstxx",
+     "do": "pop",
+     "at": "w9"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorpresa_feliz",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WEIRD FACT",
+     "pos": [
+      0,
+      -2,
+      8
+     ],
+     "show": "w2",
+     "hide": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w9",
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I told Tobi I still sleep with a night light.",
+   "set": "bedroom",
+   "place": {
+    "risstxx": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "sleep",
+     "at": "w5",
+     "on": "bed"
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "night light",
+     "pos": [
+      -4.9,
+      -7.4,
+      0
+     ],
+     "scale": 2.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5+0.3",
+     "on": [
+      "risstxx",
+      "prop:night light"
+     ],
+     "size": "medium",
+     "height": "top",
+     "az": -100,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Pop.",
+   "set": "city_street",
+   "place": {
+    "tobi": [
+     -2.5,
+     2,
+     20
+    ],
+    "risstxx": [
+     2.5,
+     2,
+     -20,
+     2.6
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "pop",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_feliz",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Tobi laughed so hard he forgot about his hair.",
+   "set": "city_street",
+   "place": {
+    "tobi": [
+     -2.5,
+     2,
+     20
+    ],
+    "risstxx": [
+     2.5,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "tobi",
+     "do": "face",
+     "face": "roblox/carcajada",
+     "at": "w1"
+    },
+    {
+     "who": "tobi",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hips"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/guino_lengua",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tobi",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": [
+      "tobi",
+      "risstxx"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Then Mayor Pepe gave a speech at the park.",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     0,
+     0
+    ],
+    "risstxx": [
+     -6,
+     3,
+     50
+    ],
+    "luna": [
+     6,
+     3,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/presumido",
+     "at": 0
+    },
+    {
+     "who": "pepe",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up"
+    }
+   ],
+   "not_shown": {
+    "gave": "gave a speech: shown by the microphone and the crowd"
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "speech",
+     "pos": [
+      1.8,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pepe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "pepe",
+     "size": "wide",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "\"I never took the money for the new slide.\"",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     0,
+     0
+    ],
+    "risstxx": [
+     -6,
+     3,
+     50
+    ],
+    "luna": [
+     6,
+     3,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/sabelotodo",
+     "at": 0
+    },
+    {
+     "who": "pepe",
+     "do": "sink",
+     "at": "w4",
+     "to": 1.6,
+     "slam": true
+    },
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/nervioso",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "mic",
+     "pos": [
+      1.8,
+      1.0,
+      0
+     ]
+    },
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      4.5,
+      -3.5
+     ],
+     "yaw": -20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pepe",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w7",
+     "on": [
+      "pepe",
+      "prop:slide"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -25
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "He sank to his neck.",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     0,
+     0,
+     1.6
+    ],
+    "risstxx": [
+     -6,
+     3,
+     50
+    ],
+    "luna": [
+     6,
+     3,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "pepe",
+     "do": "sink",
+     "at": "w1",
+     "to": 4.0,
+     "slam": true
+    },
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pepe",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "kick": "w1+0.1"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "\"And I never cheat at checkers.\"",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     0,
+     0,
+     4.0
+    ],
+    "risstxx": [
+     -6,
+     3,
+     50
+    ],
+    "luna": [
+     6,
+     3,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/travieso",
+     "at": 0
+    },
+    {
+     "who": "pepe",
+     "do": "sink",
+     "at": "w4",
+     "to": 5.5,
+     "slam": true
+    },
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pepe",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "Now only his hat was showing.",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     0,
+     0,
+     5.5
+    ],
+    "risstxx": [
+     -6,
+     3,
+     20
+    ],
+    "luna": [
+     6,
+     3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorprendido",
+     "at": "w2"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pepe",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "He needed an embarrassing truth, fast.",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     0,
+     0,
+     5.5
+    ],
+    "risstxx": [
+     -4,
+     3,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/pensando",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "at": 0,
+     "pose": "think"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "So I yelled, \"Mayor, tell them about the mirror!\"",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     0,
+     0,
+     5.5
+    ],
+    "risstxx": [
+     -4,
+     3,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/travieso",
+     "at": "w2"
+    },
+    {
+     "who": "risstxx",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      0
+     ]
+    }
+   ],
+   "not_shown": {
+    "mirror": "shown in the next shot, in his bedroom"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "He closed his eyes and said, \"I dance in front of my mirror every night.\"",
+   "set": "bedroom",
+   "place": {
+    "pepe": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/dormido",
+     "at": 0
+    },
+    {
+     "who": "pepe",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "pepe",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/super_feliz",
+     "at": "w8"
+    },
+    {
+     "who": "pepe",
+     "do": "hop",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pepe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "pepe",
+     "size": "wide",
+     "height": "chest",
+     "az": -30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Pop!",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     0,
+     0,
+     5.5
+    ],
+    "risstxx": [
+     -6,
+     3,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "pepe",
+     "do": "pop",
+     "at": 0,
+     "dur": 0.3
+    },
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/sorpresa_feliz",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pepe",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "He flew out like a cork.",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pepe",
+     "do": "fly",
+     "at": "w1",
+     "h": 6,
+     "dur": 0.3
+    },
+    {
+     "who": "pepe",
+     "do": "land",
+     "at": "w4",
+     "dur": 0.4
+    },
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/estrellas",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pepe",
+     "size": "wide",
+     "height": "ground",
+     "az": 15,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "Everyone clapped.",
+   "set": "park",
+   "place": {
+    "pepe": [
+     0,
+     -1,
+     0
+    ],
+    "risstxx": [
+     -5.5,
+     2,
+     30
+    ],
+    "luna": [
+     5.5,
+     2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_feliz",
+     "at": 0
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/feliz",
+     "at": 0
+    },
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/feliz",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "risstxx",
+      "pepe",
+      "luna"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    3,
+    2
+   ]
+  },
+  {
+   "text": "Then Luna said, \"I loved your speech.\"",
+   "set": "park",
+   "place": {
+    "pepe": [
+     -2.5,
+     0,
+     25
+    ],
+    "luna": [
+     2.5,
+     0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/feliz",
+     "at": 0
+    },
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/presumido",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "luna",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "And she sank right to her knees.",
+   "set": "park",
+   "place": {
+    "pepe": [
+     -2.5,
+     0,
+     25
+    ],
+    "luna": [
+     2.5,
+     0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "sink",
+     "at": "w3",
+     "to": 1.6,
+     "slam": true
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/avergonzado",
+     "at": "w3"
+    },
+    {
+     "who": "pepe",
+     "do": "face",
+     "face": "roblox/celoso",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "pepe",
+      "luna"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w3+0.1"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  }
+ ]
+}

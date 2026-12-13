@@ -1,0 +1,1935 @@
+{
+ "cast": {
+  "risstxx": "risstxx",
+  "kira": "kira",
+  "max": "max",
+  "sofi": "sofi",
+  "rita": "rita",
+  "bruno": "bruno",
+  "nena": "nena",
+  "aria": "aria",
+  "theo": "theo",
+  "mia": "mia",
+  "ben": "ben",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "In this town, every time you laugh, you float into the sky.",
+   "set": "park",
+   "place": {
+    "risstxx": [
+     0,
+     0,
+     0
+    ],
+    "kira": [
+     -6,
+     -3,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/carcajada",
+     "at": "w0"
+    },
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "h": 4,
+     "dur": 0.45,
+     "at": "w0"
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/carcajada",
+     "at": "w5"
+    },
+    {
+     "who": "kira",
+     "do": "fly",
+     "h": 6,
+     "dur": 0.5,
+     "at": "w7"
+    },
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "h": 10,
+     "dur": 0.6,
+     "at": "w9"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_feliz",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": 25,
+     "follow": true,
+     "kick": 0.2
+    },
+    {
+     "at": "w5",
+     "on": "kira",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w9",
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": 10,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.6
+    ],
+    [
+     "rise",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "A little giggle lifts you to the ceiling.",
+   "set": "school_hall",
+   "place": {
+    "max": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "face",
+     "face": "roblox/tonto",
+     "at": "w1"
+    },
+    {
+     "who": "max",
+     "do": "fly",
+     "h": 6.5,
+     "dur": 0.6,
+     "at": "w3"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "roblox/mareado",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "A big laugh sends you over the school.",
+   "set": "school_front",
+   "place": {
+    "sofi": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sofi",
+     "do": "face",
+     "face": "roblox/carcajada",
+     "at": "w1"
+    },
+    {
+     "who": "sofi",
+     "do": "fly",
+     "h": 10,
+     "dur": 0.8,
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "sofi",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": "sofi",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Bad news for me, because I laugh at everything.",
+   "set": "city_street",
+   "place": {
+    "risstxx": [
+     0,
+     2,
+     0
+    ],
+    "aria": [
+     -14,
+     -1.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/nervioso",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w5"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/vampiro",
+     "at": "w6"
+    },
+    {
+     "who": "aria",
+     "do": "walk",
+     "to": [
+      14,
+      -1.6
+     ],
+     "at": 0
+    }
+   ],
+   "flying": {
+    "risstxx": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "I'm Risstxx, and my feet haven't touched the ground in three days.",
+   "set": "living_room",
+   "place": {
+    "risstxx": [
+     -1,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/presumido",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/guino_lengua",
+     "at": "w6"
+    }
+   ],
+   "flying": {
+    "risstxx": 2.5
+   },
+   "signs": [
+    {
+     "text": "3 DAYS",
+     "over": "risstxx",
+     "show": "w9",
+     "z": 10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "At school, Kira told me one joke.",
+   "set": "classroom",
+   "place": {
+    "kira": [
+     -2.3,
+     3.5,
+     20
+    ],
+    "risstxx": [
+     2.3,
+     3.5,
+     -15
+    ],
+    "theo": [
+     -5.5,
+     -2.8,
+     0
+    ],
+    "mia": [
+     5.5,
+     -2.8,
+     0
+    ],
+    "ben": [
+     -5.5,
+     -7.8,
+     0
+    ],
+    "zoe": [
+     5.5,
+     -7.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "sit",
+     "on": "desk7",
+     "at": -1.2
+    },
+    {
+     "who": "ben",
+     "do": "sit",
+     "on": "desk6",
+     "at": -1.2
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "on": "desk3",
+     "at": -1.2
+    },
+    {
+     "who": "theo",
+     "do": "sit",
+     "on": "desk2",
+     "at": -1.2
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/travieso",
+     "at": 0
+    },
+    {
+     "who": "kira",
+     "do": "point",
+     "xy": [
+      2.3,
+      3.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sospechoso",
+     "at": "w2"
+    }
+   ],
+   "flying": {
+    "risstxx": 1
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kira",
+      "risstxx"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Bonk.",
+   "set": "classroom",
+   "place": {
+    "risstxx": [
+     1.8,
+     3.5,
+     0
+    ],
+    "theo": [
+     -5.5,
+     -2.8,
+     0
+    ],
+    "mia": [
+     5.5,
+     -2.8,
+     0
+    ],
+    "ben": [
+     -5.5,
+     -7.8,
+     0
+    ],
+    "zoe": [
+     5.5,
+     -7.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "sit",
+     "on": "desk7",
+     "at": -1.2
+    },
+    {
+     "who": "ben",
+     "do": "sit",
+     "on": "desk6",
+     "at": -1.2
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "on": "desk3",
+     "at": -1.2
+    },
+    {
+     "who": "theo",
+     "do": "sit",
+     "on": "desk2",
+     "at": -1.2
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/carcajada",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "h": 6.6,
+     "dur": 0.25,
+     "at": 0
+    }
+   ],
+   "flying": {
+    "risstxx": 1
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "follow": true,
+     "kick": 0.25
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.25,
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ceiling.",
+   "set": "classroom",
+   "place": {
+    "risstxx": [
+     1.8,
+     3.5,
+     0
+    ],
+    "theo": [
+     -5.5,
+     -2.8,
+     0
+    ],
+    "mia": [
+     5.5,
+     -2.8,
+     0
+    ],
+    "ben": [
+     -5.5,
+     -7.8,
+     0
+    ],
+    "zoe": [
+     5.5,
+     -7.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "sit",
+     "on": "desk7",
+     "at": -1.2
+    },
+    {
+     "who": "ben",
+     "do": "sit",
+     "on": "desk6",
+     "at": -1.2
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "on": "desk3",
+     "at": -1.2
+    },
+    {
+     "who": "theo",
+     "do": "sit",
+     "on": "desk2",
+     "at": -1.2
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/mareado",
+     "at": 0
+    }
+   ],
+   "flying": {
+    "risstxx": 6.6
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "high",
+     "az": 30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Teacher Rita said, \"That goes on the test.\"",
+   "set": "classroom",
+   "place": {
+    "rita": [
+     -0.5,
+     7.6,
+     180
+    ],
+    "risstxx": [
+     1.8,
+     3.5,
+     0
+    ],
+    "theo": [
+     -5.5,
+     -2.8,
+     0
+    ],
+    "mia": [
+     5.5,
+     -2.8,
+     0
+    ],
+    "ben": [
+     -5.5,
+     -7.8,
+     0
+    ],
+    "zoe": [
+     5.5,
+     -7.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "sit",
+     "on": "desk7",
+     "at": -1.2
+    },
+    {
+     "who": "ben",
+     "do": "sit",
+     "on": "desk6",
+     "at": -1.2
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "on": "desk3",
+     "at": -1.2
+    },
+    {
+     "who": "theo",
+     "do": "sit",
+     "on": "desk2",
+     "at": -1.2
+    },
+    {
+     "who": "rita",
+     "do": "face",
+     "face": "roblox/enojado",
+     "at": 0
+    },
+    {
+     "who": "rita",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "rita",
+     "do": "point",
+     "xy": [
+      1.8,
+      3.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/avergonzado",
+     "at": "w4"
+    }
+   ],
+   "flying": {
+    "risstxx": 6.6
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "rita",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Bruno laughed at me, and now he's stuck up there too.",
+   "set": "classroom",
+   "place": {
+    "bruno": [
+     -1.8,
+     3.5,
+     30
+    ],
+    "risstxx": [
+     1.8,
+     3.5,
+     -20
+    ],
+    "theo": [
+     -5.5,
+     -2.8,
+     0
+    ],
+    "mia": [
+     5.5,
+     -2.8,
+     0
+    ],
+    "ben": [
+     -5.5,
+     -7.8,
+     0
+    ],
+    "zoe": [
+     5.5,
+     -7.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "sit",
+     "on": "desk7",
+     "at": -1.2
+    },
+    {
+     "who": "ben",
+     "do": "sit",
+     "on": "desk6",
+     "at": -1.2
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "on": "desk3",
+     "at": -1.2
+    },
+    {
+     "who": "theo",
+     "do": "sit",
+     "on": "desk2",
+     "at": -1.2
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/carcajada",
+     "at": 0
+    },
+    {
+     "who": "bruno",
+     "do": "fly",
+     "h": 6.6,
+     "dur": 0.4,
+     "at": "w2"
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w6"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/burla",
+     "at": "w5"
+    }
+   ],
+   "flying": {
+    "risstxx": 6.6
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "bruno",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "bruno",
+      "risstxx"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But here's a fun fact: eat a cookie, and you drop right back down.",
+   "set": "cafeteria",
+   "place": {
+    "risstxx": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sabelotodo",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w5",
+     "until": "w9"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/hambriento",
+     "at": "w5"
+    },
+    {
+     "who": "risstxx",
+     "do": "land",
+     "at": "w10",
+     "dur": 0.3
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorprendido",
+     "at": "w10"
+    }
+   ],
+   "flying": {
+    "risstxx": 4
+   },
+   "signs": [
+    {
+     "text": "FUN FACT",
+     "pos": [
+      0,
+      -2,
+      9
+     ],
+     "show": "w2",
+     "hide": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "at": "w10",
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": -15,
+     "kick": "w10+0.3"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w10+0.3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "So I carry ten cookies everywhere.",
+   "set": "city_street",
+   "place": {
+    "risstxx": [
+     0,
+     2,
+     0
+    ],
+    "aria": [
+     14,
+     -1.6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/presumido",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w2"
+    },
+    {
+     "who": "aria",
+     "do": "walk",
+     "to": [
+      -14,
+      -1.6
+     ],
+     "at": 0
+    }
+   ],
+   "flying": {
+    "risstxx": 1.5
+   },
+   "signs": [
+    {
+     "text": "10 COOKIES",
+     "over": "risstxx",
+     "show": "w3",
+     "z": 9
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "On Saturday, at the playground, Grandma Nena heard my best joke.",
+   "set": "playground",
+   "place": {
+    "nena": [
+     -2.5,
+     0,
+     30
+    ],
+    "risstxx": [
+     2.5,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/travieso",
+     "at": "w5"
+    },
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/sospechoso",
+     "at": "w6"
+    },
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/sorpresa_feliz",
+     "at": "w10"
+    }
+   ],
+   "look": "day",
+   "flying": {
+    "risstxx": 1
+   },
+   "signs": [
+    {
+     "text": "SATURDAY",
+     "pos": [
+      0,
+      -3,
+      9
+     ],
+     "show": 0,
+     "hide": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nena",
+      "risstxx"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "nena",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "She laughed so hard she shot straight up.",
+   "set": "playground",
+   "place": {
+    "nena": [
+     -2.5,
+     0,
+     30
+    ],
+    "risstxx": [
+     2.5,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/carcajada",
+     "at": 0
+    },
+    {
+     "who": "nena",
+     "do": "fly",
+     "h": 14,
+     "dur": 0.4,
+     "at": "w5"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": "w6"
+    }
+   ],
+   "look": "day",
+   "flying": {
+    "risstxx": 1
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "nena",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "nena",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Higher than the pigeons.",
+   "set": "playground",
+   "place": {
+    "nena": [
+     -2.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/super_feliz",
+     "at": 0
+    },
+    {
+     "who": "nena",
+     "do": "fly",
+     "h": 22,
+     "dur": 0.8,
+     "at": 0
+    }
+   ],
+   "look": "day",
+   "flying": {
+    "nena": 14
+   },
+   "turkeys": [
+    {
+     "id": "p1",
+     "at": [
+      -6,
+      -2,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "z": 15,
+     "hover": 0.3,
+     "walk": [
+      [
+       0,
+       6,
+       -2
+      ]
+     ],
+     "speed": 6
+    },
+    {
+     "id": "p2",
+     "at": [
+      4,
+      1,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "z": 13,
+     "hover": 0.3,
+     "walk": [
+      [
+       0,
+       -6,
+       1
+      ]
+     ],
+     "speed": 5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nena",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And Grandma never carries cookies.",
+   "set": "playground",
+   "place": {
+    "nena": [
+     -2.5,
+     0,
+     0
+    ],
+    "risstxx": [
+     2.5,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": 0
+    },
+    {
+     "who": "nena",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1"
+    },
+    {
+     "who": "risstxx",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/pensando",
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "flying": {
+    "nena": 22,
+    "risstxx": 1
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "nena",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I had one cookie left.",
+   "set": "playground",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/nervioso",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    }
+   ],
+   "look": "day",
+   "flying": {
+    "risstxx": 1
+   },
+   "signs": [
+    {
+     "text": "1 COOKIE",
+     "over": "risstxx",
+     "show": "w2",
+     "z": 7.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I thought about Bruno crying over a block in his eye.",
+   "set": "school_hall",
+   "place": {
+    "bruno": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/llorando",
+     "at": "w3"
+    },
+    {
+     "who": "bruno",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w4",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bruno",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "bruno",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "sfx": [
+    [
+     "sad",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "And I laughed the biggest laugh of my life.",
+   "set": "playground",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_super_feliz",
+     "at": "w2"
+    },
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "keep": true
+    },
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "h": 3,
+     "dur": 0.5,
+     "at": "w4"
+    }
+   ],
+   "look": "day",
+   "flying": {
+    "risstxx": 1
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    },
+    {
+     "at": "w5",
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": 25,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I flew up so fast my hair almost came off.",
+   "set": "playground",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/estrellas",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "h": 21,
+     "dur": 0.45,
+     "at": "w1"
+    },
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w6",
+     "keep": true
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorprendido",
+     "at": "w6"
+    }
+   ],
+   "look": "day",
+   "flying": {
+    "risstxx": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I grabbed Grandma's hand and broke the cookie in half.",
+   "set": "playground",
+   "place": {
+    "nena": [
+     -1.8,
+     0,
+     15
+    ],
+    "risstxx": [
+     1.8,
+     0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sabelotodo",
+     "at": 0
+    },
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/sorpresa_feliz",
+     "at": "w2"
+    },
+    {
+     "who": "risstxx",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "nena",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w6"
+    }
+   ],
+   "look": "day",
+   "flying": {
+    "nena": 22,
+    "risstxx": 22
+   },
+   "contacts": [
+    [
+     "nena",
+     "risstxx",
+     0,
+     "end"
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nena",
+      "risstxx"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "One bite each.",
+   "set": "playground",
+   "place": {
+    "nena": [
+     -2,
+     0,
+     15
+    ],
+    "risstxx": [
+     2,
+     0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "nena",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/hambriento",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/hambriento",
+     "at": 0
+    }
+   ],
+   "look": "day",
+   "flying": {
+    "nena": 22,
+    "risstxx": 22
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nena",
+      "risstxx"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "We fell together, right into the sandbox.",
+   "set": "playground",
+   "place": {
+    "nena": [
+     -2.7,
+     -9,
+     0
+    ],
+    "risstxx": [
+     2.7,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": 0
+    },
+    {
+     "who": "nena",
+     "do": "drop",
+     "height": 14,
+     "at": "w5"
+    },
+    {
+     "who": "risstxx",
+     "do": "drop",
+     "height": 14,
+     "at": "w5"
+    },
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/mareado",
+     "at": "w5"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/mareado",
+     "at": "w5"
+    }
+   ],
+   "look": "day",
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "nena",
+      "risstxx"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "kick": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Grandma spit out sand and said, \"Tell me another one.\"",
+   "set": "playground",
+   "place": {
+    "nena": [
+     -2.2,
+     -9,
+     25
+    ],
+    "risstxx": [
+     2.2,
+     -9,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/asco",
+     "at": 0
+    },
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/super_feliz",
+     "at": "w5"
+    },
+    {
+     "who": "nena",
+     "do": "point",
+     "xy": [
+      2.2,
+      -9
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorprendido",
+     "at": "w2"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/carcajada",
+     "at": "w8"
+    }
+   ],
+   "look": "day",
+   "shots": [
+    {
+     "at": 0,
+     "on": "nena",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": [
+      "nena",
+      "risstxx"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Oh, and Bruno?",
+   "set": "school_hall_night",
+   "place": {
+    "bruno": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/aburrido",
+     "at": 0
+    },
+    {
+     "who": "bruno",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "flying": {
+    "bruno": 6.6
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "bruno",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He's still up there.",
+   "set": "school_hall_night",
+   "place": {
+    "bruno": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/celoso",
+     "at": "w1"
+    },
+    {
+     "who": "bruno",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "flying": {
+    "bruno": 6.6
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "bruno",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  }
+ ]
+}
