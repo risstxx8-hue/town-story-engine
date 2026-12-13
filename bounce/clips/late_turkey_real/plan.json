@@ -592,9 +592,9 @@
     {
      "at": 0.59,
      "on": "risstxx",
-     "size": "medium",
+     "size": "close",
      "height": "ground",
-     "az": -25
+     "az": 20
     }
    ],
    "life": [
@@ -1640,14 +1640,10 @@
     },
     {
      "at": 2.54,
-     "on": {
-      "x": 14,
-      "y": 0,
-      "yaw": 0
-     },
-     "size": "medium",
-     "height": "high",
-     "az": -25
+     "on": "rita",
+     "size": "close",
+     "height": "chest",
+     "az": -20
     }
    ],
    "life": [
@@ -2044,10 +2040,10 @@
     {
      "at": 0.64,
      "on": "risstxx",
-     "size": "xclose",
+     "size": "close",
      "height": "chest",
-     "az": -20,
-     "punch": 0.76
+     "az": 60,
+     "pose_at": "w3+0.3"
     }
    ],
    "life": [
