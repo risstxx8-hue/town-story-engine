@@ -620,10 +620,11 @@
      "prop": "night_light",
      "name": "night light",
      "pos": [
-      -6.5,
-      -6,
+      -4.9,
+      -7.4,
       0
-     ]
+     ],
+     "scale": 2.5
     }
    ],
    "shots": [
@@ -635,11 +636,15 @@
      "az": 0
     },
     {
-     "at": "w5",
-     "on": "prop:night light",
+     "at": "w5+0.3",
+     "on": [
+      "risstxx",
+      "prop:night light"
+     ],
      "size": "medium",
-     "height": "chest",
-     "az": 20
+     "height": "top",
+     "az": -100,
+     "world_az": true
     }
    ],
    "life": [
@@ -716,7 +721,7 @@
      "who": "tobi",
      "do": "pose",
      "at": "w1",
-     "pose": "hands_on_face"
+     "pose": "hips"
     },
     {
      "who": "risstxx",
@@ -873,11 +878,10 @@
      "prop": "slide",
      "name": "slide",
      "pos": [
-      9,
-      -7,
-      0
+      4.5,
+      -3.5
      ],
-     "yaw": 30
+     "yaw": -20
     }
    ],
    "shots": [
@@ -896,7 +900,7 @@
      ],
      "size": "wide",
      "height": "chest",
-     "az": 30
+     "az": -25
     }
    ],
    "life": [
