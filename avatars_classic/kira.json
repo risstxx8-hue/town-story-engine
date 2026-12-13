@@ -1,0 +1,19 @@
+{
+  "name": "kira",
+  "role": "nucleo: mejor amiga",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/grin.png",
+  "accessories": [
+    82563746282309
+  ],
+  "shirt": 11730984257,
+  "pants": 3890514537
+}
