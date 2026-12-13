@@ -362,7 +362,7 @@
      "at": 0.74,
      "on": "nico",
      "size": "medium",
-     "height": "top",
+     "height": "ground",
      "az": -25
     },
     {
@@ -422,7 +422,7 @@
      "at": 0.77,
      "on": "nico",
      "size": "close",
-     "height": "high",
+     "height": "ground",
      "az": 25
     }
    ],
@@ -593,7 +593,7 @@
      "at": 0.59,
      "on": "risstxx",
      "size": "medium",
-     "height": "high",
+     "height": "ground",
      "az": -25
     }
    ],
@@ -1330,7 +1330,7 @@
      "at": 0.83,
      "on": "ben",
      "size": "medium",
-     "height": "top",
+     "height": "ground",
      "az": -25
     }
    ],

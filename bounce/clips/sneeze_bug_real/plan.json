@@ -238,7 +238,7 @@
      "at": 0.65,
      "on": "remy",
      "size": "medium",
-     "height": "top",
+     "height": "ground",
      "az": -25
     }
    ],
@@ -390,7 +390,7 @@
      "at": 0.7,
      "on": "theo",
      "size": "close",
-     "height": "high",
+     "height": "ground",
      "az": 25
     }
    ],
@@ -553,7 +553,7 @@
      "at": 1.77,
      "on": "vega",
      "size": "medium",
-     "height": "high",
+     "height": "ground",
      "az": -25
     }
    ],
@@ -1315,7 +1315,7 @@
      "at": 0.8,
      "on": "fogo",
      "size": "close",
-     "height": "high",
+     "height": "ground",
      "az": 25
     }
    ],
@@ -1949,7 +1949,7 @@
      "at": 0.83,
      "on": "luna",
      "size": "medium",
-     "height": "high",
+     "height": "ground",
      "az": -25
     }
    ],
@@ -2093,7 +2093,7 @@
      "at": 0.77,
      "on": "risstxx",
      "size": "close",
-     "height": "high",
+     "height": "ground",
      "az": 25
     }
    ],
