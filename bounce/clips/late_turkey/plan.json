@@ -1665,13 +1665,14 @@
     {
      "at": 0,
      "on": {
-      "x": 0.5,
-      "y": -3,
+      "x": 0.4,
+      "y": -3.4,
       "yaw": 0
      },
      "size": "medium",
-     "height": "ground",
-     "az": 0
+     "height": "chest",
+     "az": 60,
+     "world_az": true
     }
    ],
    "sfx": [
