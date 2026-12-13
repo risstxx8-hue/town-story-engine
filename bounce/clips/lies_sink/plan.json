@@ -934,7 +934,7 @@
      "who": "pepe",
      "do": "sink",
      "at": "w1",
-     "to": 4.6,
+     "to": 4.0,
      "slam": true
     },
     {
@@ -967,7 +967,7 @@
      0,
      0,
      0,
-     4.6
+     4.0
     ],
     "risstxx": [
      -6,
@@ -1060,11 +1060,8 @@
     },
     {
      "at": "w3",
-     "on": [
-      "risstxx",
-      "luna"
-     ],
-     "size": "wide",
+     "on": "risstxx",
+     "size": "medium",
      "height": "chest",
      "az": 0
     }
