@@ -11,7 +11,7 @@
  "beats": [
   {
    "text": "In this town, every time you laugh, you float into the sky.",
-   "set": "baseplate",
+   "set": "park",
    "place": {
     "risstxx": [
      0,
@@ -105,8 +105,8 @@
     ]
    ],
    "life": [
-    0,
-    0
+    2,
+    1
    ]
   },
   {
@@ -213,7 +213,7 @@
   },
   {
    "text": "Bad news for me, because I laugh at everything.",
-   "set": "baseplate",
+   "set": "bedroom",
    "place": {
     "risstxx": [
      0,
@@ -605,7 +605,7 @@
   },
   {
    "text": "But here's a fun fact: eat a cookie, and you drop right back down.",
-   "set": "baseplate",
+   "set": "cafeteria",
    "place": {
     "risstxx": [
      0,
@@ -693,8 +693,8 @@
     ]
    ],
    "life": [
-    0,
-    0
+    2,
+    1
    ]
   },
   {
@@ -1098,7 +1098,7 @@
   },
   {
    "text": "So I thought about Bruno crying over a block in his eye.",
-   "set": "baseplate_night",
+   "set": "school_hall",
    "place": {
     "bruno": [
      0,
@@ -1146,7 +1146,7 @@
    ],
    "life": [
     0,
-    0
+    1
    ]
   },
   {

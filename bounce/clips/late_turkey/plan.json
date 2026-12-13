@@ -1062,7 +1062,7 @@
   },
   {
    "text": "Here's a fun fact: if someone hugs you, you turn back.",
-   "set": "baseplate",
+   "set": "park",
    "place": {
     "ben": [
      1.5,
@@ -1151,12 +1151,12 @@
    ],
    "life": [
     0,
-    0
+    1
    ]
   },
   {
    "text": "Any hug works, even a tiny one.",
-   "set": "baseplate",
+   "set": "park",
    "place": {
     "ben": [
      2.2,
@@ -1203,8 +1203,8 @@
     }
    ],
    "life": [
-    0,
-    0
+    2,
+    1
    ]
   },
   {

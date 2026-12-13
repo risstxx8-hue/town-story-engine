@@ -12,7 +12,7 @@
  "beats": [
   {
    "text": "In this town, every time you lie, you sink into the floor.",
-   "set": "baseplate",
+   "set": "school_front",
    "place": {
     "risstxx": [
      0,
@@ -74,13 +74,13 @@
     ]
    ],
    "life": [
-    0,
-    0
+    2,
+    1
    ]
   },
   {
    "text": "Small lies take you to your knees.",
-   "set": "baseplate",
+   "set": "cafeteria",
    "place": {
     "theo": [
      0,
@@ -113,13 +113,13 @@
     }
    ],
    "life": [
-    0,
-    0
+    2,
+    1
    ]
   },
   {
    "text": "Big lies take you to your neck.",
-   "set": "baseplate",
+   "set": "park",
    "place": {
     "zoe": [
      0,
@@ -158,13 +158,13 @@
     }
    ],
    "life": [
-    0,
-    0
+    2,
+    1
    ]
   },
   {
    "text": "The biggest lie ever told?",
-   "set": "baseplate_night",
+   "set": "school_hall_night",
    "place": {
     "gary": [
      0,
@@ -197,7 +197,7 @@
   },
   {
    "text": "They're still digging.",
-   "set": "baseplate_night",
+   "set": "school_hall_night",
    "place": {
     "gary": [
      0,
@@ -523,7 +523,7 @@
   },
   {
    "text": "But here's a weird fact: say something embarrassing, and you pop right back out.",
-   "set": "baseplate",
+   "set": "driveway",
    "place": {
     "risstxx": [
      0,
