@@ -956,7 +956,8 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0
+     "az": 0,
+     "world_az": true
     }
    ],
    "life": [
