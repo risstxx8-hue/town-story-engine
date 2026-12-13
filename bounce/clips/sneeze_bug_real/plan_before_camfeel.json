@@ -1,0 +1,2106 @@
+{
+ "caption_style": "caps_top",
+ "cast": {
+  "risstxx": "risstxx",
+  "vega": "vega",
+  "luna": "luna",
+  "fogo": "fogo",
+  "kira": "kira",
+  "theo": "theo",
+  "rosa": "rosa",
+  "remy": "remy",
+  "aria": "aria"
+ },
+ "beats": [
+  {
+   "text": "In this town, every time you sneeze, you become more bug.",
+   "set": "park",
+   "place": {
+    "risstxx": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "bug",
+     "at": 0,
+     "to": 3,
+     "dur": 0.3
+    },
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "at": 0.15,
+     "h": 4,
+     "dur": 0.5
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/estrellas",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "kick": 0.3
+    },
+    {
+     "at": "w6",
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": 1.62,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 1.74
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "One sneeze gives you spots.",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/enfermo",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "bug",
+     "at": "w1",
+     "to": 1
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/asco",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 0.62,
+     "on": "theo",
+     "size": "close",
+     "height": "ground",
+     "az": 35
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Two sneezes, antennae.",
+   "set": "school_front",
+   "place": {
+    "rosa": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "bug",
+     "at": "w2",
+     "to": 2
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": "w2"
+    }
+   ],
+   "bugs": {
+    "rosa": 1
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "rosa",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Three sneezes, and you get wings.",
+   "set": "playground",
+   "place": {
+    "remy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "bug",
+     "at": "w4",
+     "to": 3
+    },
+    {
+     "who": "remy",
+     "do": "fly",
+     "at": "w5",
+     "h": 3
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "roblox/estrellas",
+     "at": "w5"
+    }
+   ],
+   "bugs": {
+    "remy": 2
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": 0.65,
+     "on": "remy",
+     "size": "medium",
+     "height": "ground",
+     "az": -25
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Four sneezes?",
+   "set": "school_hall_night",
+   "place": {
+    "theo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/pensando",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "think"
+    }
+   ],
+   "bugs": {
+    "theo": 3
+   },
+   "signs": [
+    {
+     "text": "4 ???",
+     "over": "theo",
+     "show": 0,
+     "z": 7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody knows.",
+   "set": "school_hall_night",
+   "place": {
+    "theo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/neutra",
+     "at": 0
+    }
+   ],
+   "bugs": {
+    "theo": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody has ever made it to four.",
+   "set": "school_hall_night",
+   "place": {
+    "theo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0.7
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.75,
+     "pose": "hands_on_head"
+    }
+   ],
+   "bugs": {
+    "theo": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": 0.7,
+     "on": "theo",
+     "size": "close",
+     "height": "ground",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Risstxx, and I'm allergic to everything.",
+   "set": "living_room",
+   "place": {
+    "risstxx": [
+     -3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/feliz",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/enfermo",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 0.61,
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "Dust, cats, flowers, even my own socks.",
+   "set": "living_room",
+   "place": {
+    "risstxx": [
+     -3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asco",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "at": "w3",
+     "pose": "facepalm"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/cansado",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": 0.99,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "punch": 1.11
+    }
+   ]
+  },
+  {
+   "text": "At the doctor, Doctor Vega said, \"Whatever you do, don't sneeze.\"",
+   "set": "doctor_office",
+   "place": {
+    "vega": [
+     -2.5,
+     0,
+     25
+    ],
+    "risstxx": [
+     2.5,
+     0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "vega",
+     "do": "face",
+     "face": "roblox/enojado",
+     "at": "w4"
+    },
+    {
+     "who": "vega",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      2.5,
+      0
+     ]
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/nervioso",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vega",
+      "risstxx"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "vega",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 1.77,
+     "on": "vega",
+     "size": "medium",
+     "height": "ground",
+     "az": -25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then a ladybug landed on my nose.",
+   "set": "doctor_office",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorprendido",
+     "at": "w5"
+    }
+   ],
+   "not_shown": {
+    "landed": "the ladybug flies down onto his nose"
+   },
+   "turkeys": [
+    {
+     "id": "lb",
+     "at": [
+      5,
+      0.8,
+      -90
+     ],
+     "style": "ladybug",
+     "scale": 0.35,
+     "z": 5.5,
+     "hover": 0.2,
+     "walk": [
+      [
+       "w1",
+       2.7,
+       0.8
+      ]
+     ],
+     "speed": 4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.88,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Achoo.",
+   "set": "doctor_office",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "bug",
+     "at": 0,
+     "to": 1,
+     "dur": 0.4
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Spots.",
+   "set": "doctor_office",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/nervioso",
+     "at": 0
+    }
+   ],
+   "bugs": {
+    "risstxx": 1
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Achoo.",
+   "set": "doctor_office",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "bug",
+     "at": 0,
+     "to": 2,
+     "dur": 0.3
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": 0
+    }
+   ],
+   "bugs": {
+    "risstxx": 1
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "punch": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Antennae.",
+   "set": "doctor_office",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorprendido",
+     "at": 0
+    }
+   ],
+   "bugs": {
+    "risstxx": 2
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Achoo.",
+   "set": "doctor_office",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "bug",
+     "at": 0,
+     "to": 3,
+     "dur": 0.3
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": 0
+    }
+   ],
+   "bugs": {
+    "risstxx": 2
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "punch": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Wings!",
+   "set": "doctor_office",
+   "place": {
+    "risstxx": [
+     2.5,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "at": 0,
+     "h": 2.5
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/estrellas",
+     "at": 0
+    }
+   ],
+   "bugs": {
+    "risstxx": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I buzzed right out of the office, bouncing off the ceiling.",
+   "set": "doctor_office",
+   "place": {
+    "vega": [
+     -3,
+     0,
+     25
+    ],
+    "risstxx": [
+     2.5,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "at": "w5",
+     "h": 4.6,
+     "dur": 0.3
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/mareado",
+     "at": "w7"
+    },
+    {
+     "who": "vega",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "vega",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w2"
+    }
+   ],
+   "bugs": {
+    "risstxx": 3
+   },
+   "flying": {
+    "risstxx": 2.5
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vega",
+      "risstxx"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    },
+    {
+     "at": 1.54,
+     "on": "risstxx",
+     "size": "close",
+     "height": "ground",
+     "az": 35
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Luna says there's a cure: someone draws a circle on you with a marker.",
+   "set": "dining_room",
+   "place": {
+    "luna": [
+     -2.2,
+     0,
+     30
+    ],
+    "theo": [
+     2.2,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/sabelotodo",
+     "at": 0
+    },
+    {
+     "who": "luna",
+     "do": "draw",
+     "at": "w6",
+     "on": "theo",
+     "until": "w11"
+    },
+    {
+     "who": "theo",
+     "do": "cure",
+     "at": "w12"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/feliz",
+     "at": "w12"
+    }
+   ],
+   "bugs": {
+    "theo": 2
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "luna",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": [
+      "luna",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It's the only thing that works.",
+   "set": "dining_room",
+   "place": {
+    "luna": [
+     -2.2,
+     0,
+     30
+    ],
+    "theo": [
+     2.2,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "luna",
+     "do": "nod",
+     "at": "w2"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/presumido",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "luna",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But Luna was at school.",
+   "set": "school_hall",
+   "place": {
+    "luna": [
+     0,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/aburrido",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "luna",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "So I flew straight to school, sneezing the whole way.",
+   "set": "city_street",
+   "place": {
+    "risstxx": [
+     -8,
+     2,
+     90
+    ],
+    "aria": [
+     6,
+     9,
+     200
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      8,
+      2
+     ],
+     "stop": false
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/enfermo",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": "w6"
+    },
+    {
+     "who": "aria",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": "w3"
+    }
+   ],
+   "bugs": {
+    "risstxx": 3
+   },
+   "flying": {
+    "risstxx": 5
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "wide",
+     "height": "ground",
+     "az": 160,
+     "follow": true
+    },
+    {
+     "at": 0.97,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Guard Fogo yelled, \"No flying in the hallway!\"",
+   "set": "school_hall",
+   "place": {
+    "fogo": [
+     -2.5,
+     0,
+     30
+    ],
+    "risstxx": [
+     3,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "fogo",
+     "do": "face",
+     "face": "roblox/furioso",
+     "at": "w1"
+    },
+    {
+     "who": "fogo",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      3,
+      0
+     ]
+    }
+   ],
+   "bugs": {
+    "risstxx": 3
+   },
+   "flying": {
+    "risstxx": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": -10
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Fogo takes rules very seriously.",
+   "set": "school_hall",
+   "place": {
+    "fogo": [
+     -2.5,
+     0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "fogo",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true
+    },
+    {
+     "who": "fogo",
+     "do": "face",
+     "face": "roblox/neutra",
+     "at": 0
+    },
+    {
+     "who": "fogo",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": 0.8,
+     "on": "fogo",
+     "size": "close",
+     "height": "ground",
+     "az": 25
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "I crashed right into Kira.",
+   "set": "school_hall",
+   "place": {
+    "kira": [
+     1.6,
+     0,
+     -20
+    ],
+    "risstxx": [
+     -1.6,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kira",
+     "do": "fall_back",
+     "at": "w3"
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w2"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": "w2"
+    },
+    {
+     "who": "risstxx",
+     "do": "land",
+     "at": "w3"
+    }
+   ],
+   "bugs": {
+    "risstxx": 3
+   },
+   "flying": {
+    "risstxx": 1.5
+   },
+   "contacts": [
+    [
+     "kira",
+     "risstxx",
+     "w2",
+     "end"
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "risstxx",
+      "kira"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.59,
+     "on": "kira",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "And Kira sneezed too.",
+   "set": "school_hall",
+   "place": {
+    "kira": [
+     3,
+     0,
+     0
+    ],
+    "risstxx": [
+     -1,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kira",
+     "do": "bug",
+     "at": "w2",
+     "to": 3,
+     "dur": 0.6
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w2"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorprendido",
+     "at": "w3"
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0.72
+    }
+   ],
+   "bugs": {
+    "risstxx": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "kira",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.72,
+     "on": "kira",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "punch": 0.84
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Now we were both bugs, buzzing in circles around the lockers.",
+   "set": "school_hall",
+   "place": {
+    "kira": [
+     3,
+     0,
+     0
+    ],
+    "risstxx": [
+     -3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kira",
+     "do": "fly",
+     "at": "w1",
+     "h": 3
+    },
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "at": "w1",
+     "h": 3.5
+    },
+    {
+     "who": "kira",
+     "do": "fly",
+     "at": "w5",
+     "h": 4.2,
+     "dur": 0.8
+    },
+    {
+     "who": "risstxx",
+     "do": "fly",
+     "at": "w5",
+     "h": 2.6,
+     "dur": 0.8
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/mareado",
+     "at": "w6"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/mareado",
+     "at": "w6"
+    }
+   ],
+   "bugs": {
+    "risstxx": 3,
+    "kira": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "risstxx",
+      "kira"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.9,
+     "on": "kira",
+     "size": "medium",
+     "height": "ground",
+     "az": -55
+    },
+    {
+     "at": 1.67,
+     "on": "kira",
+     "size": "close",
+     "height": "chest",
+     "az": 40
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Then Luna walked out of class, marker in hand.",
+   "set": "school_hall",
+   "place": {
+    "luna": [
+     -1,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1,
+      0
+     ]
+    },
+    {
+     "who": "luna",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "luna",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": 0.67,
+     "on": "luna",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "follow": true,
+     "punch": 0.79
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "She didn't even look surprised.",
+   "set": "school_hall",
+   "place": {
+    "luna": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/neutra",
+     "at": 0
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": 0.53
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "luna",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.53,
+     "on": "luna",
+     "size": "close",
+     "height": "ground",
+     "az": 35
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "One circle for me.",
+   "set": "school_hall",
+   "place": {
+    "luna": [
+     -1,
+     0,
+     30
+    ],
+    "risstxx": [
+     2.5,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "draw",
+     "at": 0,
+     "on": "risstxx",
+     "until": "w3"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/timido",
+     "at": 0
+    }
+   ],
+   "bugs": {
+    "risstxx": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "luna",
+      "risstxx"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "One circle for Kira.",
+   "set": "school_hall",
+   "place": {
+    "luna": [
+     -1,
+     0,
+     -30
+    ],
+    "kira": [
+     -4.5,
+     0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "draw",
+     "at": 0,
+     "on": "kira",
+     "until": "w3"
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/timido",
+     "at": 0
+    }
+   ],
+   "bugs": {
+    "kira": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kira",
+      "luna"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Sparkle.",
+   "set": "school_hall",
+   "place": {
+    "kira": [
+     -5.5,
+     0,
+     20
+    ],
+    "luna": [
+     -0.5,
+     0,
+     0
+    ],
+    "risstxx": [
+     4.5,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "cure",
+     "at": 0
+    },
+    {
+     "who": "kira",
+     "do": "cure",
+     "at": 0
+    }
+   ],
+   "bugs": {
+    "risstxx": 3,
+    "kira": 3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Cured.",
+   "set": "school_hall",
+   "place": {
+    "kira": [
+     -5.5,
+     0,
+     20
+    ],
+    "luna": [
+     -0.5,
+     0,
+     0
+    ],
+    "risstxx": [
+     4.5,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_feliz",
+     "at": 0
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/super_feliz",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "We landed on the floor, totally normal again.",
+   "set": "school_hall",
+   "place": {
+    "kira": [
+     -5.5,
+     0,
+     20
+    ],
+    "luna": [
+     -0.5,
+     0,
+     0
+    ],
+    "risstxx": [
+     4.5,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "jump",
+     "at": "w1",
+     "height": 2
+    },
+    {
+     "who": "kira",
+     "do": "jump",
+     "at": "w1",
+     "height": 2
+    },
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "kira",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_super_feliz",
+     "at": "w4"
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/super_feliz",
+     "at": "w4"
+    }
+   ],
+   "not_shown": {
+    "landed": "they hop and land right after the cure"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kira",
+      "luna",
+      "risstxx"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.83,
+     "on": "luna",
+     "size": "medium",
+     "height": "ground",
+     "az": -25
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Then Luna sneezed.",
+   "set": "school_hall",
+   "place": {
+    "luna": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "luna",
+     "do": "bug",
+     "at": "w2",
+     "to": 1
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "luna",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And we both reached for the marker.",
+   "set": "school_hall",
+   "place": {
+    "kira": [
+     -5.5,
+     0,
+     20
+    ],
+    "luna": [
+     -0.5,
+     0,
+     0
+    ],
+    "risstxx": [
+     4.5,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "risstxx",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -1,
+      0
+     ]
+    },
+    {
+     "who": "kira",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -1,
+      0
+     ]
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/travieso",
+     "at": "w3"
+    },
+    {
+     "who": "kira",
+     "do": "face",
+     "face": "roblox/travieso",
+     "at": "w3"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/burla",
+     "at": 0.77
+    }
+   ],
+   "bugs": {
+    "luna": 1
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kira",
+      "luna",
+      "risstxx"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.77,
+     "on": "risstxx",
+     "size": "close",
+     "height": "ground",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

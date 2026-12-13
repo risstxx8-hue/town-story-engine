@@ -1,5 +1,5 @@
 {
- "caption_style": "caps_top",
+ "caption_style": "lower_mid",
  "cast": {
   "risstxx": "risstxx",
   "tobi": "tobi",
@@ -64,7 +64,10 @@
      "size": "medium",
      "height": "ground",
      "az": 20,
-     "kick": 0.3
+     "kick": 0.3,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     },
     {
      "at": 0.55,
@@ -72,21 +75,29 @@
      "size": "xclose",
      "height": "chest",
      "az": -20,
-     "punch": 0.67
+     "punch": 0.67,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": "w6",
      "on": "risstxx",
      "size": "close",
      "height": "ground",
-     "az": -20
+     "az": -20,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     },
     {
      "at": 1.88,
      "on": "risstxx",
      "size": "medium",
      "height": "ground",
-     "az": 30
+     "az": 30,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     }
    ],
    "sfx": [
@@ -138,14 +149,9 @@
      "on": "theo",
      "size": "medium",
      "height": "chest",
-     "az": 15
-    },
-    {
-     "at": 0.64,
-     "on": "theo",
-     "size": "close",
-     "height": "ground",
-     "az": 25
+     "az": 15,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -190,15 +196,10 @@
      "on": "zoe",
      "size": "medium",
      "height": "ground",
-     "az": -15
-    },
-    {
-     "at": 0.71,
-     "on": "zoe",
-     "size": "close",
-     "height": "chest",
-     "az": 20,
-     "punch": 0.83
+     "az": -15,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -243,15 +244,10 @@
      "on": "gary",
      "size": "medium",
      "height": "high",
-     "az": 0
-    },
-    {
-     "at": 0.57,
-     "on": "gary",
-     "size": "xclose",
-     "height": "ground",
-     "az": 15,
-     "punch": 0.69
+     "az": 0,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [
@@ -291,7 +287,10 @@
      "on": "gary",
      "size": "close",
      "height": "high",
-     "az": 20
+     "az": 20,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     }
    ],
    "life": [
@@ -347,14 +346,9 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 10
-    },
-    {
-     "at": 0.95,
-     "on": "max",
-     "size": "medium",
-     "height": "ground",
-     "az": -25
+     "az": 10,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -393,14 +387,10 @@
      "on": "max",
      "size": "medium",
      "height": "high",
-     "az": 0
-    },
-    {
-     "at": 0.76,
-     "on": "max",
-     "size": "close",
-     "height": "chest",
-     "az": 40
+     "az": 0,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [
@@ -463,15 +453,10 @@
      "on": "risstxx",
      "size": "medium",
      "height": "chest",
-     "az": 15
-    },
-    {
-     "at": 0.9,
-     "on": "risstxx",
-     "size": "xclose",
-     "height": "chest",
-     "az": -20,
-     "punch": 1.02
+     "az": 15,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -526,21 +511,19 @@
      "on": "tobi",
      "size": "medium",
      "height": "chest",
-     "az": 15
-    },
-    {
-     "at": 0.69,
-     "on": "tobi",
-     "size": "close",
-     "height": "ground",
-     "az": 35
+     "az": 15,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": "w6",
      "on": "tobi",
      "size": "close",
      "height": "chest",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     }
    ],
    "life": [
@@ -588,7 +571,10 @@
      "on": "risstxx",
      "size": "close",
      "height": "chest",
-     "az": -10
+     "az": -10,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [
@@ -633,7 +619,10 @@
      "size": "medium",
      "height": "ground",
      "az": 0,
-     "kick": "w0+0.1"
+     "kick": "w0+0.1",
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -695,28 +684,19 @@
      "on": "risstxx",
      "size": "medium",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": "w5",
-     "on": "risstxx",
-     "size": "close",
-     "height": "chest",
-     "az": 20
+     "az": 0,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": 1.51,
      "on": "risstxx",
      "size": "medium",
      "height": "ground",
-     "az": -25
-    },
-    {
-     "at": "w9",
-     "on": "risstxx",
-     "size": "wide",
-     "height": "ground",
-     "az": -15
+     "az": -25,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [
@@ -760,14 +740,10 @@
      "on": "risstxx",
      "size": "wide",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": 0.69,
-     "on": "risstxx",
-     "size": "medium",
-     "height": "chest",
-     "az": 30
+     "az": 0,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     },
     {
      "at": "w5+0.3",
@@ -778,7 +754,9 @@
      "size": "medium",
      "height": "top",
      "az": -100,
-     "world_az": true
+     "world_az": true,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -821,7 +799,10 @@
      "on": "risstxx",
      "size": "wide",
      "height": "ground",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -870,14 +851,10 @@
      "on": "tobi",
      "size": "medium",
      "height": "chest",
-     "az": 15
-    },
-    {
-     "at": 0.69,
-     "on": "tobi",
-     "size": "wide",
-     "height": "ground",
-     "az": -30
+     "az": 15,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     },
     {
      "at": "w5",
@@ -887,7 +864,10 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     }
    ],
    "life": [
@@ -949,14 +929,9 @@
      "on": "pepe",
      "size": "medium",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": "w5",
-     "on": "pepe",
-     "size": "wide",
-     "height": "chest",
-     "az": 25
+     "az": 0,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -1031,7 +1006,10 @@
      "on": "pepe",
      "size": "medium",
      "height": "chest",
-     "az": 10
+     "az": 10,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     },
     {
      "at": "w7",
@@ -1041,7 +1019,10 @@
      ],
      "size": "wide",
      "height": "chest",
-     "az": -25
+     "az": -25,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -1092,7 +1073,9 @@
      "size": "medium",
      "height": "ground",
      "az": 0,
-     "kick": "w1+0.1"
+     "kick": "w1+0.1",
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -1148,14 +1131,10 @@
      "on": "pepe",
      "size": "close",
      "height": "ground",
-     "az": 0
-    },
-    {
-     "at": 0.72,
-     "on": "pepe",
-     "size": "medium",
-     "height": "chest",
-     "az": -25
+     "az": 0,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     }
    ],
    "life": [
@@ -1204,14 +1183,10 @@
      "on": "pepe",
      "size": "medium",
      "height": "high",
-     "az": 0
-    },
-    {
-     "at": "w3",
-     "on": "risstxx",
-     "size": "medium",
-     "height": "chest",
-     "az": 0
+     "az": 0,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [
@@ -1255,14 +1230,10 @@
      "on": "risstxx",
      "size": "close",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": 0.93,
-     "on": "risstxx",
-     "size": "medium",
-     "height": "ground",
-     "az": 30
+     "az": 0,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -1318,14 +1289,19 @@
      "on": "risstxx",
      "size": "medium",
      "height": "chest",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": 1.12,
      "on": "risstxx",
      "size": "close",
      "height": "chest",
-     "az": -35
+     "az": -35,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [
@@ -1385,29 +1361,19 @@
      "on": "pepe",
      "size": "medium",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": 0.83,
-     "on": "pepe",
-     "size": "xclose",
-     "height": "chest",
-     "az": -20,
-     "punch": 0.95
+     "az": 0,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     },
     {
      "at": "w7",
      "on": "pepe",
      "size": "wide",
      "height": "chest",
-     "az": -30
-    },
-    {
-     "at": 2.23,
-     "on": "pepe",
-     "size": "close",
-     "height": "ground",
-     "az": 35
+     "az": -30,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -1451,7 +1417,10 @@
      "on": "pepe",
      "size": "wide",
      "height": "ground",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -1497,7 +1466,9 @@
      "size": "wide",
      "height": "ground",
      "az": 15,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "sfx": [
@@ -1574,7 +1545,10 @@
      ],
      "size": "wide",
      "height": "chest",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     }
    ],
    "life": [
@@ -1617,14 +1591,9 @@
      "on": "luna",
      "size": "close",
      "height": "chest",
-     "az": -10
-    },
-    {
-     "at": 0.96,
-     "on": "luna",
-     "size": "close",
-     "height": "ground",
-     "az": 25
+     "az": -10,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -1678,14 +1647,10 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "kick": "w3+0.1"
-    },
-    {
-     "at": 0.52,
-     "on": "pepe",
-     "size": "close",
-     "height": "ground",
-     "az": 25
+     "kick": "w3+0.1",
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [

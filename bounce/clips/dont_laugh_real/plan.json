@@ -1,5 +1,5 @@
 {
- "caption_style": "caps_top",
+ "caption_style": "lower_mid",
  "cast": {
   "risstxx": "risstxx",
   "kira": "kira",
@@ -79,7 +79,9 @@
      "height": "ground",
      "az": 25,
      "follow": true,
-     "kick": 0.2
+     "kick": 0.2,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": "w5",
@@ -87,7 +89,9 @@
      "size": "medium",
      "height": "chest",
      "az": -30,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": "w9",
@@ -95,7 +99,9 @@
      "size": "wide",
      "height": "ground",
      "az": 10,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "sfx": [
@@ -153,15 +159,9 @@
      "size": "medium",
      "height": "ground",
      "az": 20,
-     "follow": true
-    },
-    {
-     "at": 0.97,
-     "on": "max",
-     "size": "wide",
-     "height": "ground",
-     "az": -30,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "sfx": [
@@ -207,14 +207,19 @@
      "on": "sofi",
      "size": "medium",
      "height": "chest",
-     "az": 15
+     "az": 15,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": "w3",
      "on": "sofi",
      "size": "wide",
      "height": "ground",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "sfx": [
@@ -288,14 +293,20 @@
      "on": "risstxx",
      "size": "close",
      "height": "chest",
-     "az": -15
+     "az": -15,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     },
     {
      "at": 1.06,
      "on": "risstxx",
      "size": "close",
      "height": "ground",
-     "az": 35
+     "az": 35,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [
@@ -349,21 +360,19 @@
      "on": "risstxx",
      "size": "medium",
      "height": "chest",
-     "az": 20
-    },
-    {
-     "at": "w4",
-     "on": "risstxx",
-     "size": "wide",
-     "height": "ground",
-     "az": -25
+     "az": 20,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     },
     {
      "at": 1.83,
      "on": "risstxx",
      "size": "medium",
      "height": "ground",
-     "az": -40
+     "az": -40,
+     "move": "hold",
+     "drift": 0.03
     }
    ]
   },
@@ -461,14 +470,10 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": "w4",
-     "on": "risstxx",
-     "size": "close",
-     "height": "chest",
-     "az": -10
+     "az": 0,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [
@@ -556,7 +561,9 @@
      "height": "ground",
      "az": 0,
      "follow": true,
-     "kick": 0.25
+     "kick": 0.25,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "sfx": [
@@ -642,7 +649,9 @@
      "on": "risstxx",
      "size": "medium",
      "height": "ground",
-     "az": 30
+     "az": 30,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -747,14 +756,10 @@
      "on": "rita",
      "size": "medium",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": "w4",
-     "on": "risstxx",
-     "size": "medium",
-     "height": "ground",
-     "az": -10
+     "az": 0,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -864,24 +869,19 @@
      "size": "medium",
      "height": "chest",
      "az": 15,
-     "follow": true
-    },
-    {
-     "at": "w5",
-     "on": [
-      "bruno",
-      "risstxx"
-     ],
-     "size": "wide",
-     "height": "ground",
-     "az": 0
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": 1.46,
      "on": "bruno",
      "size": "close",
      "height": "ground",
-     "az": -30
+     "az": -30,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     }
    ],
    "sfx": [
@@ -960,22 +960,19 @@
      "on": "risstxx",
      "size": "medium",
      "height": "chest",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": "w5",
      "on": "risstxx",
      "size": "close",
      "height": "chest",
-     "az": 25
-    },
-    {
-     "at": "w10",
-     "on": "risstxx",
-     "size": "wide",
-     "height": "ground",
-     "az": -15,
-     "kick": "w10+0.3"
+     "az": 25,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "sfx": [
@@ -1052,7 +1049,9 @@
      "size": "medium",
      "height": "chest",
      "az": 20,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": 1.0,
@@ -1060,7 +1059,9 @@
      "size": "wide",
      "height": "ground",
      "az": -30,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -1128,29 +1129,20 @@
      ],
      "size": "wide",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": 0.65,
-     "on": "nena",
-     "size": "xclose",
-     "height": "ground",
-     "az": 15,
-     "punch": 0.77
+     "az": 0,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     },
     {
      "at": "w6",
      "on": "nena",
      "size": "close",
      "height": "chest",
-     "az": 20
-    },
-    {
-     "at": 2.12,
-     "on": "nena",
-     "size": "medium",
-     "height": "ground",
-     "az": -35
+     "az": 20,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "life": [
@@ -1204,7 +1196,10 @@
      "on": "nena",
      "size": "medium",
      "height": "chest",
-     "az": 10
+     "az": 10,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     },
     {
      "at": "w5",
@@ -1212,7 +1207,9 @@
      "size": "wide",
      "height": "ground",
      "az": 0,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "sfx": [
@@ -1305,7 +1302,9 @@
      "size": "wide",
      "height": "ground",
      "az": 0,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -1365,14 +1364,10 @@
      "on": "nena",
      "size": "medium",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": "w3",
-     "on": "risstxx",
-     "size": "close",
-     "height": "chest",
-     "az": 20
+     "az": 0,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -1422,7 +1417,9 @@
      "on": "risstxx",
      "size": "close",
      "height": "chest",
-     "az": -15
+     "az": -15,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -1461,14 +1458,10 @@
      "on": "bruno",
      "size": "medium",
      "height": "chest",
-     "az": 15
-    },
-    {
-     "at": "w5",
-     "on": "bruno",
-     "size": "close",
-     "height": "ground",
-     "az": -10
+     "az": 15,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     },
     {
      "at": 1.39,
@@ -1476,7 +1469,9 @@
      "size": "xclose",
      "height": "ground",
      "az": -20,
-     "punch": 1.51
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "sfx": [
@@ -1534,15 +1529,9 @@
      "size": "close",
      "height": "chest",
      "az": 0,
-     "punch": "w2"
-    },
-    {
-     "at": "w5",
-     "on": "risstxx",
-     "size": "medium",
-     "height": "ground",
-     "az": 25,
-     "follow": true
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -1605,15 +1594,9 @@
      "size": "wide",
      "height": "ground",
      "az": 0,
-     "follow": true
-    },
-    {
-     "at": "w5",
-     "on": "risstxx",
-     "size": "close",
-     "height": "chest",
-     "az": 20,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     },
     {
      "at": 1.5,
@@ -1621,7 +1604,9 @@
      "size": "close",
      "height": "ground",
      "az": 35,
-     "follow": true
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "sfx": [
@@ -1699,14 +1684,19 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     },
     {
      "at": 1.14,
      "on": "risstxx",
      "size": "close",
      "height": "ground",
-     "az": 30
+     "az": 30,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "sfx": [
@@ -1776,7 +1766,10 @@
      ],
      "size": "close",
      "height": "chest",
-     "az": 0
+     "az": 0,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ],
    "life": [
@@ -1848,18 +1841,10 @@
      },
      "size": "wide",
      "height": "high",
-     "az": 0
-    },
-    {
-     "at": "w4",
-     "on": [
-      "nena",
-      "risstxx"
-     ],
-     "size": "wide",
-     "height": "ground",
      "az": 0,
-     "kick": "w5"
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "sfx": [
@@ -1937,7 +1922,10 @@
      "on": "nena",
      "size": "close",
      "height": "chest",
-     "az": 10
+     "az": 10,
+     "move": "hold",
+     "orbit": -4,
+     "orbit_drift": -0.22
     },
     {
      "at": "w5",
@@ -1947,14 +1935,9 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0
-    },
-    {
-     "at": 1.71,
-     "on": "nena",
-     "size": "xclose",
-     "height": "ground",
-     "az": -15
+     "az": 0,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "life": [
@@ -1996,7 +1979,10 @@
      "on": "bruno",
      "size": "wide",
      "height": "ground",
-     "az": 0
+     "az": 0,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ]
   },
@@ -2034,7 +2020,10 @@
      "on": "bruno",
      "size": "close",
      "height": "chest",
-     "az": 15
+     "az": 15,
+     "move": "hold",
+     "orbit": 4,
+     "orbit_drift": 0.22
     }
    ]
   }

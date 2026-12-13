@@ -1,0 +1,2372 @@
+{
+ "caption_style": "caps_top",
+ "cast": {
+  "risstxx": "risstxx",
+  "sofi": "sofi",
+  "gus": "gus",
+  "nico": "nico",
+  "rita": "rita",
+  "bruno": "bruno",
+  "nena": "nena",
+  "dex": "dex",
+  "ben": "ben",
+  "mia": "mia",
+  "zoe": "zoe",
+  "theo": "theo",
+  "aria": "aria"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you're late, you turn into a turkey.",
+   "set": "school_front",
+   "place": {
+    "dex": [
+     -9,
+     1,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "run",
+     "at": "w0",
+     "to": [
+      3,
+      1
+     ]
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w4"
+    },
+    {
+     "who": "dex",
+     "do": "turkey",
+     "at": "w9",
+     "id": "t0"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 1.06
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "t0",
+     "at": "dex",
+     "show": "w9",
+     "trail": "dex"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "follow": true
+    },
+    {
+     "at": 1.06,
+     "on": "dex",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "follow": true,
+     "punch": 1.18
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "One minute late?",
+   "set": "school_front",
+   "place": {
+    "ben": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "roblox/nervioso",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 MIN",
+     "over": "ben",
+     "show": 0,
+     "z": 6.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Gobble.",
+   "set": "school_front",
+   "place": {
+    "ben": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "turkey",
+     "at": 0,
+     "id": "t1"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "t1",
+     "at": [
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Five minutes late?",
+   "set": "school_hall",
+   "place": {},
+   "do": [],
+   "signs": [
+    {
+     "text": "5 MIN",
+     "pos": [
+      0,
+      0,
+      6
+     ],
+     "show": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "t2",
+     "at": [
+      -2,
+      0,
+      30
+     ]
+    },
+    {
+     "id": "t3",
+     "at": [
+      2,
+      1,
+      -30
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "You start pecking the floor.",
+   "set": "school_hall",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "t2",
+     "at": [
+      -2,
+      0,
+      30
+     ],
+     "pecks": [
+      "w2",
+      "w3",
+      "w4"
+     ]
+    },
+    {
+     "id": "t3",
+     "at": [
+      2,
+      1,
+      -30
+     ],
+     "pecks": [
+      "w2+0.2",
+      "w4"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -2,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    },
+    {
+     "at": 0.6,
+     "on": {
+      "x": -2,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 35
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "My cousin Nico was late once, and filmed the whole thing.",
+   "set": "city_street",
+   "place": {
+    "nico": [
+     0,
+     2,
+     0
+    ],
+    "aria": [
+     -14,
+     -1.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "nico",
+     "do": "face",
+     "face": "roblox/presumido",
+     "at": "w1"
+    },
+    {
+     "who": "nico",
+     "do": "hold",
+     "at": "w5",
+     "item": "phone"
+    },
+    {
+     "who": "nico",
+     "do": "selfie",
+     "at": "w8",
+     "sink": 0
+    },
+    {
+     "who": "nico",
+     "do": "face",
+     "face": "roblox/super_feliz",
+     "at": "w8"
+    },
+    {
+     "who": "aria",
+     "do": "walk",
+     "to": [
+      14,
+      -1.6
+     ],
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nico",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 0.74,
+     "on": "nico",
+     "size": "medium",
+     "height": "ground",
+     "az": -25
+    },
+    {
+     "at": "w7",
+     "on": "nico",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "His video got two million views.",
+   "set": "living_room",
+   "place": {
+    "nico": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nico",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "nico",
+     "do": "face",
+     "face": "roblox/estrellas",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2,000,000 VIEWS",
+     "over": "nico",
+     "show": "w3",
+     "z": 7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nico",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.77,
+     "on": "nico",
+     "size": "close",
+     "height": "ground",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He's still a little bit proud of it.",
+   "set": "living_room",
+   "place": {
+    "nico": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nico",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips"
+    },
+    {
+     "who": "nico",
+     "do": "face",
+     "face": "roblox/sabelotodo",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nico",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": 0.66,
+     "on": "nico",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Risstxx, and I have never been late.",
+   "set": "living_room",
+   "place": {
+    "risstxx": [
+     -3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/presumido",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/guino",
+     "at": 0.67
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 0.67,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "punch": 0.79
+    }
+   ]
+  },
+  {
+   "text": "Not once.",
+   "set": "living_room",
+   "place": {
+    "risstxx": [
+     -3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sabelotodo",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Not even on pajama day.",
+   "set": "bedroom",
+   "place": {
+    "risstxx": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/guino_lengua",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hips"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": 0.59,
+     "on": "risstxx",
+     "size": "close",
+     "height": "ground",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Until Monday.",
+   "set": "living_room",
+   "place": {
+    "risstxx": [
+     -3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": "w0"
+    },
+    {
+     "who": "risstxx",
+     "do": "shock",
+     "at": "w0"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MONDAY",
+     "over": "risstxx",
+     "show": 0,
+     "z": 7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w0+0.1"
+    }
+   ]
+  },
+  {
+   "text": "I was running to school with Sofi, when Gus the pizza guy dropped forty pizzas on the sidewalk.",
+   "set": "city_street",
+   "place": {
+    "risstxx": [
+     -10,
+     2.5,
+     90
+    ],
+    "sofi": [
+     -12,
+     -2.5,
+     90
+    ],
+    "gus": [
+     6,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "run",
+     "at": "w0",
+     "to": [
+      2,
+      2.5
+     ],
+     "stop": true
+    },
+    {
+     "who": "sofi",
+     "do": "run",
+     "at": "w0",
+     "to": [
+      0,
+      -2.5
+     ],
+     "stop": true
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/feliz",
+     "at": 0
+    },
+    {
+     "who": "sofi",
+     "do": "face",
+     "face": "roblox/feliz",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_box",
+     "until": "w12"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w12"
+    },
+    {
+     "who": "gus",
+     "do": "shock",
+     "at": "w12"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_feliz",
+     "at": 0.71
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 3.22
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      4.5,
+      0,
+      0
+     ],
+     "show": "w13"
+    },
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza",
+     "pos": [
+      3.5,
+      2,
+      0
+     ],
+     "yaw": 30,
+     "show": "w13"
+    },
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza2",
+     "pos": [
+      5.5,
+      -1.5,
+      0
+     ],
+     "yaw": -20,
+     "show": "w13"
+    }
+   ],
+   "signs": [
+    {
+     "text": "40",
+     "over": "gus",
+     "show": "w13",
+     "z": 7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "risstxx",
+      "sofi"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 160,
+     "follow": true
+    },
+    {
+     "at": 0.71,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "gus",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w13",
+     "on": [
+      "gus",
+      "prop:pizzas"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 55
+    },
+    {
+     "at": 3.22,
+     "on": "gus",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 3.34
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w13",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Cheese everywhere.",
+   "set": "city_street",
+   "place": {
+    "gus": [
+     6,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box_open",
+     "name": "cheese",
+     "pos": [
+      3.5,
+      2,
+      0
+     ],
+     "yaw": 30
+    },
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza2",
+     "pos": [
+      5.5,
+      -1.5,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza3",
+     "pos": [
+      1.5,
+      0.5,
+      0
+     ],
+     "yaw": 60
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:cheese",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "We slipped, we spun, and we landed on our backs.",
+   "set": "city_street",
+   "place": {
+    "risstxx": [
+     -3,
+     0,
+     0
+    ],
+    "sofi": [
+     2.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": "w0"
+    },
+    {
+     "who": "sofi",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w0"
+    },
+    {
+     "who": "risstxx",
+     "do": "fall_back",
+     "at": "w6"
+    },
+    {
+     "who": "sofi",
+     "do": "fall_back",
+     "at": "w6"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/mareado",
+     "at": "w8"
+    },
+    {
+     "who": "sofi",
+     "do": "face",
+     "face": "roblox/mareado",
+     "at": "w8"
+    }
+   ],
+   "not_shown": {
+    "landed": "they land on their backs (fall_back)"
+   },
+   "props": [
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza",
+     "pos": [
+      3.5,
+      0,
+      0
+     ],
+     "yaw": 30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "risstxx",
+      "sofi"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "risstxx",
+      "sofi"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "The bell rang.",
+   "set": "school_front",
+   "place": {
+    "risstxx": [
+     -3,
+     0,
+     0
+    ],
+    "sofi": [
+     2.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "lie",
+     "at": 0,
+     "x": -3,
+     "y": 0,
+     "z": 0,
+     "yaw": 0
+    },
+    {
+     "who": "sofi",
+     "do": "lie",
+     "at": 0,
+     "x": 2.5,
+     "y": 0,
+     "z": 0,
+     "yaw": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": "w1"
+    },
+    {
+     "who": "sofi",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "risstxx",
+      "sofi"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     "w0",
+     0.6
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "school_front",
+   "place": {
+    "risstxx": [
+     -3,
+     0,
+     0
+    ],
+    "sofi": [
+     2.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "turkey",
+     "at": 0,
+     "id": "tr"
+    },
+    {
+     "who": "sofi",
+     "do": "turkey",
+     "at": 0,
+     "id": "ts"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      -3,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ts",
+     "at": [
+      2.5,
+      0,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Two turkeys.",
+   "set": "school_front",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      -1,
+      2.5,
+      20
+     ],
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "ts",
+     "at": [
+      -1,
+      -2.5,
+      -20
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "pos": [
+      -1,
+      0,
+      4
+     ],
+     "show": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Here's a fun fact: if someone hugs you, you turn back.",
+   "set": "park",
+   "place": {
+    "ben": [
+     1.5,
+     0,
+     -20
+    ],
+    "mia": [
+     -1.5,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "turkey",
+     "at": 0,
+     "id": "tb",
+     "sfx": false
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "roblox/sabelotodo",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "unturkey",
+     "at": "w7",
+     "id": "tb"
+    },
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w7",
+     "to": "ben"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "roblox/sorpresa_feliz",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "roblox/presumido",
+     "at": 0.75
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tb",
+     "at": [
+      1.5,
+      0,
+      -20
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FUN FACT",
+     "pos": [
+      0,
+      -2,
+      7.5
+     ],
+     "show": "w1",
+     "hide": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.75,
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 35
+    },
+    {
+     "at": "w7",
+     "on": [
+      "mia",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 60
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Any hug works, even a tiny one.",
+   "set": "park",
+   "place": {
+    "ben": [
+     2.2,
+     0,
+     -20
+    ],
+    "mia": [
+     -2.2,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hug",
+     "at": "w4",
+     "to": "mia",
+     "until": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "roblox/ternura",
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "roblox/timido",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "ben"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": 0.83,
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": -25
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "But nobody hugs a turkey.",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     -6,
+     4,
+     90
+    ],
+    "theo": [
+     -8,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      8,
+      4
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6,
+      0.5
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "roblox/asco",
+     "at": "w3"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/aburrido",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      -1,
+      -3.2,
+      0
+     ]
+    },
+    {
+     "id": "ts",
+     "at": [
+      1.5,
+      -3.5,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -3,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.65,
+     "on": {
+      "x": 0,
+      "y": -3,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "high",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kids screamed and ran for the cafeteria.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     -3,
+     -3,
+     0
+    ],
+    "theo": [
+     2,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.5,
+      2
+     ],
+     "stop": true
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3.5,
+      2
+     ],
+     "stop": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      -9,
+      -2,
+      90
+     ],
+     "walk": [
+      [
+       0,
+       -4,
+       -2
+      ]
+     ]
+    },
+    {
+     "id": "ts",
+     "at": [
+      -10,
+      -3.5,
+      90
+     ],
+     "walk": [
+      [
+       0,
+       -5,
+       -3.5
+      ]
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "theo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.11,
+     "on": "theo",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Teacher Rita chased us down the hall, yelling, \"No turkeys in my school!\"",
+   "set": "school_hall",
+   "place": {
+    "rita": [
+     -12,
+     0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "rita",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3,
+      0
+     ],
+     "stop": true
+    },
+    {
+     "who": "rita",
+     "do": "face",
+     "face": "roblox/furioso",
+     "at": 0
+    },
+    {
+     "who": "rita",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      14,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      -3,
+      1.5,
+      90
+     ],
+     "walk": [
+      [
+       0,
+       20,
+       1.5
+      ]
+     ],
+     "speed": 10
+    },
+    {
+     "id": "ts",
+     "at": [
+      -2,
+      -1.5,
+      90
+     ],
+     "walk": [
+      [
+       0,
+       21,
+       -1.5
+      ]
+     ],
+     "speed": 10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rita",
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "follow": true
+    },
+    {
+     "at": 0.85,
+     "on": "rita",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "follow": true,
+     "punch": 0.97
+    },
+    {
+     "at": "w7",
+     "on": {
+      "x": 14,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 2.54,
+     "on": "rita",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "Then we saw Bruno by the lockers.",
+   "set": "school_hall",
+   "place": {
+    "bruno": [
+     0,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/neutra",
+     "at": 0
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": 0.71
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      -3.5,
+      -1.5,
+      130
+     ]
+    },
+    {
+     "id": "ts",
+     "at": [
+      3.5,
+      -1.5,
+      230
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bruno",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.71,
+     "on": "bruno",
+     "size": "close",
+     "height": "chest",
+     "az": 40
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Bruno never hugs anyone.",
+   "set": "school_hall",
+   "place": {
+    "bruno": [
+     0,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bruno",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/enojado",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bruno",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Not even his grandma.",
+   "set": "living_room",
+   "place": {
+    "bruno": [
+     2.5,
+     1,
+     -30
+    ],
+    "nena": [
+     -3,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nena",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward"
+    },
+    {
+     "who": "nena",
+     "do": "face",
+     "face": "roblox/amoroso",
+     "at": 0
+    },
+    {
+     "who": "bruno",
+     "do": "backwards",
+     "at": "w1",
+     "dist": 3,
+     "dur": 0.8
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/asco",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nena",
+      "bruno"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So Sofi pecked his shoe.",
+   "set": "school_hall",
+   "place": {
+    "bruno": [
+     0,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ts",
+     "at": [
+      0.6,
+      -2.6,
+      180
+     ],
+     "pecks": [
+      "w2",
+      "w3"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0.4,
+      "y": -3.4,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "And I gave him my saddest turkey eyes.",
+   "set": "school_hall",
+   "place": {
+    "bruno": [
+     0,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/triste",
+     "at": "w5"
+    }
+   ],
+   "not_shown": {
+    "gave": "gave him sad eyes: no object"
+   },
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      -1,
+      -2.2,
+      160
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1,
+      "y": -2.2,
+      "yaw": 180
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -40
+    },
+    {
+     "at": "w5",
+     "on": "bruno",
+     "size": "close",
+     "height": "chest",
+     "az": -35
+    }
+   ],
+   "sfx": [
+    [
+     "sad",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Bruno sighed, and hugged us both.",
+   "set": "school_hall",
+   "place": {
+    "bruno": [
+     0,
+     -4.5,
+     0
+    ],
+    "risstxx": [
+     -1.6,
+     -2.6,
+     150
+    ],
+    "sofi": [
+     -4.5,
+     -1.5,
+     150
+    ]
+   },
+   "do": [
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/cansado",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "turkey",
+     "at": 0,
+     "id": "tr"
+    },
+    {
+     "who": "sofi",
+     "do": "turkey",
+     "at": 0,
+     "id": "ts"
+    },
+    {
+     "who": "risstxx",
+     "do": "unturkey",
+     "at": "w3",
+     "id": "tr"
+    },
+    {
+     "who": "sofi",
+     "do": "unturkey",
+     "at": "w3",
+     "id": "ts"
+    },
+    {
+     "who": "bruno",
+     "do": "hug",
+     "at": "w3",
+     "to": "risstxx"
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/ternura",
+     "at": "w3"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorprendido",
+     "at": "w3"
+    },
+    {
+     "who": "sofi",
+     "do": "face",
+     "face": "roblox/sorprendido",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      -1.6,
+      -2.6,
+      150
+     ],
+     "hide": "w3"
+    },
+    {
+     "id": "ts",
+     "at": [
+      -4.5,
+      -1.5,
+      150
+     ],
+     "hide": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "bruno",
+      "risstxx"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "world_az": true
+    },
+    {
+     "at": 0.64,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": 60,
+     "pose_at": "w3+0.3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "school_hall",
+   "place": {
+    "bruno": [
+     0,
+     -4.5,
+     0
+    ],
+    "risstxx": [
+     -3.5,
+     -2.4,
+     20
+    ],
+    "sofi": [
+     3.5,
+     -2.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sorpresa_feliz",
+     "at": 0
+    },
+    {
+     "who": "sofi",
+     "do": "face",
+     "face": "roblox/sorpresa_feliz",
+     "at": 0
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/avergonzado",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "risstxx",
+      "bruno",
+      "sofi"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "We were back.",
+   "set": "school_hall",
+   "place": {
+    "bruno": [
+     0,
+     -4.5,
+     0
+    ],
+    "risstxx": [
+     -2.5,
+     -2,
+     20
+    ],
+    "sofi": [
+     2.5,
+     -2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "sofi",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/super_feliz",
+     "at": 0
+    },
+    {
+     "who": "sofi",
+     "do": "face",
+     "face": "roblox/super_feliz",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "risstxx",
+      "sofi"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And Bruno?",
+   "set": "school_hall",
+   "place": {
+    "bruno": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/feliz",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bruno",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He was ten seconds late for class.",
+   "set": "classroom",
+   "place": {
+    "bruno": [
+     0,
+     3.5,
+     0
+    ],
+    "theo": [
+     -5.5,
+     -2.8,
+     0
+    ],
+    "mia": [
+     5.5,
+     -2.8,
+     0
+    ],
+    "ben": [
+     -5.5,
+     -7.8,
+     0
+    ],
+    "zoe": [
+     5.5,
+     -7.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "sit",
+     "on": "desk7",
+     "at": -1.2
+    },
+    {
+     "who": "ben",
+     "do": "sit",
+     "on": "desk6",
+     "at": -1.2
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "on": "desk3",
+     "at": -1.2
+    },
+    {
+     "who": "theo",
+     "do": "sit",
+     "on": "desk2",
+     "at": -1.2
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w2"
+    },
+    {
+     "who": "bruno",
+     "do": "turkey",
+     "at": "w5",
+     "id": "tbr"
+    },
+    {
+     "who": "bruno",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0.77
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tbr",
+     "at": [
+      0,
+      3.5,
+      0
+     ],
+     "show": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 SEC",
+     "over": "bruno",
+     "show": "w3",
+     "z": 7.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bruno",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.77,
+     "on": "bruno",
+     "size": "close",
+     "height": "ground",
+     "az": 35
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     "w4",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Gobble.",
+   "set": "school_hall",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "tbr",
+     "at": [
+      0,
+      -2,
+      0
+     ],
+     "pecks": [
+      "w0+0.1"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}
