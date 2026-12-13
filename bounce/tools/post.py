@@ -49,6 +49,11 @@ STYLES["word"] = dict(fonts=WORD_FONTS, cap=34.0 / 540, base=0.61, pitch=56 / 96
 TOP_FONTS = [(os.path.join(ROOT, "assets", "fonts", "Montserrat-800.ttf"), None)] + TITLE_FONTS
 STYLES["word_top"] = dict(fonts=TOP_FONTS, cap=26.0 / 540, base=0.235, pitch=44 / 960, stroke=3.6 / 540,
                           track=0.01, wrap=0.9, color=(255, 255, 255), pop=True)
+# "word_low": one lowercase word at a time, small, a little below the middle, thin outline + soft shadow
+# (reference "The G.O.A.T.", 2026-12-13: baseline ~73 % down, x-height ~3.3 % of the width).
+# plan.json "caption_style": "lower_mid".
+STYLES["word_low"] = dict(fonts=TOP_FONTS, cap=25.0 / 540, base=0.735, pitch=44 / 960, stroke=2.2 / 540,
+                          track=0.0, wrap=0.9, color=(255, 255, 255), pop=True)
 _font_cache = {}
 
 

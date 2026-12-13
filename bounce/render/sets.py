@@ -436,7 +436,8 @@ def tex_mat(name, kind, tile=10.0, tint="#ffffff", tint_mix=0.0, bright=1.0, rou
 
 
 def grass_mat(name="grass"):
-    return tex_mat(name, "grass", tile=9.0, tint="#7fd13b", tint_mix=0.5, bright=1.28, rough=0.95, normal=0.8)
+    # finer, less washed-out blades (reference "The G.O.A.T." 2026-12-13; was tile 9, tint 0.5, bright 1.28)
+    return tex_mat(name, "grass", tile=6.0, tint="#7fd13b", tint_mix=0.38, bright=1.12, rough=0.95, normal=1.0)
 
 
 def concrete_mat(name="concrete", tint="#c9c5cf"):

@@ -1,0 +1,600 @@
+{
+ "caption_style": "lower_mid",
+ "cast": {
+  "risstxx": "risstxx",
+  "tobi": "tobi",
+  "max": "max",
+  "pepe": "pepe",
+  "luna": "luna",
+  "theo": "theo",
+  "zoe": "zoe",
+  "gary": "gary",
+  "aria": "aria"
+ },
+ "beats": [
+  {
+   "text": "In this town, every time you lie, you sink into the floor.",
+   "set": "school_front",
+   "place": {
+    "risstxx": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/travieso",
+     "at": "w0"
+    },
+    {
+     "who": "risstxx",
+     "do": "sink",
+     "at": "w0",
+     "to": 2.6,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/asustado",
+     "at": "w1"
+    },
+    {
+     "who": "risstxx",
+     "do": "sink",
+     "at": "w9",
+     "to": 3.6,
+     "dur": 0.4
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/angustiado",
+     "at": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "kick": 0.3
+    },
+    {
+     "at": 0.55,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 0.67
+    },
+    {
+     "at": "w6",
+     "on": "risstxx",
+     "size": "close",
+     "height": "ground",
+     "az": -20
+    },
+    {
+     "at": 1.88,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": 30
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Small lies take you to your knees.",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/nervioso",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "at": "w2",
+     "to": 1.5,
+     "slam": true
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0.64
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 0.64,
+     "on": "theo",
+     "size": "close",
+     "height": "ground",
+     "az": 25
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Big lies take you to your neck.",
+   "set": "park",
+   "place": {
+    "zoe": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "roblox/sospechoso",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "at": "w1",
+     "to": 4.0,
+     "slam": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "roblox/asustado",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": 0.71,
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "punch": 0.83
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "The biggest lie ever told?",
+   "set": "school_hall_night",
+   "place": {
+    "gary": [
+     0,
+     0,
+     0,
+     4.4
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "roblox/nervioso",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0.57
+    },
+    {
+     "who": "gary",
+     "do": "pose",
+     "at": 0.62,
+     "pose": "hands_on_head"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": 0.57,
+     "on": "gary",
+     "size": "xclose",
+     "height": "ground",
+     "az": 15,
+     "punch": 0.69
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "They're still digging.",
+   "set": "school_hall_night",
+   "place": {
+    "gary": [
+     0,
+     0,
+     0,
+     4.4
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "sink",
+     "at": 0,
+     "to": 5.6,
+     "dur": 1.2
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "roblox/angustiado",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "close",
+     "height": "high",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My cousin Max said he didn't eat the cookies.",
+   "set": "living_room",
+   "place": {
+    "max": [
+     7.5,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "eat",
+     "at": "w5",
+     "item": "cookie",
+     "until": "w8"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "roblox/travieso",
+     "at": "w3"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "roblox/sabelotodo",
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookies",
+     "on": "coffee_table",
+     "x": 10.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "max",
+      "prop:cookies"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": 0.95,
+     "on": "max",
+     "size": "medium",
+     "height": "ground",
+     "az": -25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now he's just a head on the carpet.",
+   "set": "living_room",
+   "place": {
+    "max": [
+     7.5,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "sink",
+     "at": "w1",
+     "to": 4.0,
+     "slam": true
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "roblox/aburrido",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": 0.76,
+     "on": "max",
+     "size": "close",
+     "height": "chest",
+     "az": 40
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Risstxx, and I'm a terrible liar.",
+   "set": "city_street",
+   "place": {
+    "risstxx": [
+     0,
+     2,
+     0
+    ],
+    "aria": [
+     -14,
+     -1.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/feliz",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/avergonzado",
+     "at": "w4"
+    },
+    {
+     "who": "aria",
+     "do": "walk",
+     "to": [
+      14,
+      -1.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/timido",
+     "at": 0.9
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 0.9,
+     "on": "risstxx",
+     "size": "xclose",
+     "height": "chest",
+     "az": -20,
+     "punch": 1.02
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Yesterday Tobi asked if I liked his new hair.",
+   "set": "city_street",
+   "place": {
+    "tobi": [
+     -2.5,
+     2,
+     20
+    ],
+    "risstxx": [
+     2.5,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "tobi",
+     "do": "face",
+     "face": "roblox/presumido",
+     "at": "w1"
+    },
+    {
+     "who": "tobi",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/sospechoso",
+     "at": "w7"
+    },
+    {
+     "who": "tobi",
+     "do": "face",
+     "face": "roblox/guino",
+     "at": 0.69
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tobi",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 0.69,
+     "on": "tobi",
+     "size": "close",
+     "height": "ground",
+     "az": 35
+    },
+    {
+     "at": "w6",
+     "on": "tobi",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I said yes.",
+   "set": "city_street",
+   "place": {
+    "tobi": [
+     -2.5,
+     2,
+     20
+    ],
+    "risstxx": [
+     2.5,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/nervioso",
+     "at": 0
+    },
+    {
+     "who": "risstxx",
+     "do": "nod",
+     "at": "w2"
+    },
+    {
+     "who": "risstxx",
+     "do": "face",
+     "face": "risstxx/feliz",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "risstxx",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  }
+ ]
+}

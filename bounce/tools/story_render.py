@@ -115,7 +115,9 @@ for k, w in enumerate(words):
     t0 = times[k][0]
     t1 = times[k + 1][0] if k + 1 < len(words) else tm["duration"]
     text = w.strip('".,!?;:¿¡').lower()
-    if text and cap_style == "caps_top":
+    if text and cap_style == "lower_mid":
+        caps.append([t0, t1, text, "word_low"])
+    elif text and cap_style == "caps_top":
         caps.append([t0, t1, text.upper(), "word_top"])
     elif text:
         caps.append([t0, t1, text, "word"])

@@ -877,11 +877,14 @@ def build_beat(plan, i):
             others = [x for x in actors.values() if x not in subj_list]
             c = None
             base_az = sh.get("az", 0)
+            # optional camera feel: "drift" %/fr, "orbit" deg in the ease-out, "orbit_drift" deg/fr (a slow
+            # sideways glide), "pan" deg; absent keys keep the engine defaults
+            _feel = {k: sh[k] for k in ("drift", "orbit", "orbit_drift", "pan") if k in sh}
             for daz in (0, 45, -45, 90, -90, 135, -135):      # auto-rotate until no cast member blocks the lens
                 c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
                            az=base_az + daz, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
                            follow=sh.get("follow", False), pose_t=at(sh["pose_at"]) if "pose_at" in sh else None,
-                           world_az=sh.get("world_az", False))
+                           world_az=sh.get("world_az", False), **_feel)
                 if not others or not _blocked(S, t, others):
                     break
                 S.cuts.pop()
@@ -889,7 +892,7 @@ def build_beat(plan, i):
             if c is None:
                 c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
                            az=base_az, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
-                           follow=sh.get("follow", False), world_az=sh.get("world_az", False))
+                           follow=sh.get("follow", False), world_az=sh.get("world_az", False), **_feel)
             if "kick" in sh:
                 C.kick(c, at(sh["kick"]))
             if "punch" in sh:
