@@ -4,7 +4,7 @@
   "height": 1.05,
   "body_colors": {"head": "#DCE8E2", "torso": "#DCE8E2", "left_arm": "#DCE8E2", "right_arm": "#DCE8E2", "left_leg": "#DCE8E2", "right_leg": "#DCE8E2"},
   "face": "personajes/risstxx/face_vampiro.png",
-  "accessories": [63690008],
+  "accessories": [139952763739095],
   "shirt": "/home/user/town-story-engine/personajes/risstxx/shirt_risstxx.png",
   "pants": "/home/user/town-story-engine/personajes/risstxx/pants_risstxx.png"
 }
