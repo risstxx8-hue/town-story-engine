@@ -973,6 +973,16 @@
      "move": "push",
      "amount": 0.08,
      "drift": 0.09
+    },
+    {
+     "at": "w10",
+     "on": "risstxx",
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "follow": true,
+     "move": "hold",
+     "drift": 0.03
     }
    ],
    "sfx": [
