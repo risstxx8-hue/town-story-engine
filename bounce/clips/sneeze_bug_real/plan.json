@@ -298,7 +298,7 @@
      "on": "theo",
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": 35,
      "move": "push",
      "amount": 0.08,
      "drift": 0.09
