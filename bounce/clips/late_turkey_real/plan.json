@@ -1882,9 +1882,9 @@
     {
      "id": "tr",
      "at": [
-      -1,
-      -2.2,
-      160
+      -0.6,
+      0.8,
+      180
      ]
     }
    ],
@@ -1892,15 +1892,16 @@
     {
      "at": 0,
      "on": {
-      "x": -1,
-      "y": -2.2,
+      "x": -0.6,
+      "y": 0.8,
       "yaw": 180
      },
-     "size": "medium",
-     "height": "chest",
-     "az": -40,
-     "move": "hold",
-     "drift": 0.03
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "move": "push",
+     "amount": 0.08,
+     "drift": 0.09
     }
    ],
    "sfx": [
