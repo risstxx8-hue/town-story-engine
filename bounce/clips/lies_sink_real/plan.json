@@ -1228,9 +1228,9 @@
     {
      "at": 0,
      "on": "risstxx",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": 35,
      "move": "hold",
      "orbit": 4,
      "orbit_drift": 0.22
